@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supreme Pipes | Premium Pipe Supplier — Indore</title>
+  <meta name="description" content="Supreme Pipes — India's trusted pipe supplier in Indore. GI, MS, PVC, HDPE, SS pipes for residential, commercial and industrial projects across Madhya Pradesh.">
+  <meta property="og:title" content="Supreme Pipes | Premium Pipe Supplier — Indore">
+  <meta property="og:description" content="Strength you can rely on. Premium pipe supply across Madhya Pradesh since 2004.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ---- Hero keyframes (page-scoped) ---- */
+    @keyframes heroPan {
+      from { transform: scale(1.05) translateX(-20px); }
+      to   { transform: scale(1.12) translateX(20px); }
+    }
+    @keyframes revealLine {
+      from { transform: translateY(100%); opacity: 0; }
+      to   { transform: translateY(0);    opacity: 1; }
+    }
+
+    /* ---- Hero base styles ---- */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      /* Remove top-margin: navbar is fixed, hero starts at top of page */
+      margin-top: 0;
+    }
+
+    /* ---- Hero background ---- */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(5,8,13,0.92) 0%, rgba(15,21,32,0.60) 60%, rgba(5,8,13,0.85) 100%),
+        url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1600&q=80') center/cover no-repeat;
+      animation: heroPan 20s ease-in-out infinite alternate;
+    }
+
+    /* ---- Hero inner content wrapper ---- */
+    /* This push ensures the badge + h1 are BELOW the 72px navbar */
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 5%;
+      width: 100%;
+      /* Push content down so it clears the navbar */
+      padding-top: 108px;
+    }
+
+    @media (max-width: 768px) {
+      .hero { height: auto; min-height: 100svh; padding-bottom: 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="scroll-progress"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html">
+      <div class="logo-icon">🔩</div>
+      <div class="logo-text">SUPREME <span>PIPES</span></div>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </div>
+    <a class="nav-cta" href="contact.html">Get a Quote</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="about.html">About</a>
+    <a class="nav-link" href="projects.html">Projects</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+    <a class="nav-cta" style="margin-top:16px;text-align:center;" href="contact.html">Get a Quote</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+
+    <!-- hero-inner: this div has the padding-top that clears the navbar -->
+    <div class="hero-inner">
+
+      <!-- ISO Certified badge — now always visible above navbar -->
+      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,107,43,0.12);border:1px solid var(--border-bright);padding:6px 16px;border-radius:50px;font-size:12px;font-weight:500;color:var(--orange);letter-spacing:2px;text-transform:uppercase;margin-bottom:24px;animation:fadeInUp 0.8s 0.2s both,floatUD 4s 1s ease-in-out infinite;">
+        <span style="font-size:8px;animation:pulse 2s infinite;">●</span>
+        🏆 ISO Certified Supplier — Indore
+      </div>
+
+      <h1 style="font-family:var(--font-display);font-size:clamp(56px,8vw,110px);line-height:0.95;color:var(--white);margin-bottom:16px;overflow:hidden;">
+        <span style="display:block;animation:revealLine 0.8s 0.4s both;">SUPREME</span>
+        <span style="display:block;animation:revealLine 0.8s 0.6s both;color:var(--orange);text-shadow:0 0 40px rgba(255,107,43,0.4);">QUALITY.</span>
+        <span style="display:block;animation:revealLine 0.8s 0.8s both;">UNMATCHED</span>
+        <span style="display:block;animation:revealLine 0.8s 1.0s both;">SUPPLY.</span>
+      </h1>
+
+      <p style="font-size:clamp(16px,2vw,20px);color:var(--chrome);max-width:560px;line-height:1.7;margin-bottom:40px;animation:fadeInUp 0.8s 1s both;">
+        India's most trusted pipe supplier serving Madhya Pradesh. GI, MS, PVC, HDPE, and stainless steel — we deliver strength you can build on.
+      </p>
+
+      <div class="hero-btns" style="display:flex;gap:16px;flex-wrap:wrap;animation:fadeInUp 0.8s 1.2s both;">
+        <a class="btn-primary" href="projects.html">Explore Products</a>
+        <a class="btn-ghost"   href="contact.html">Contact Us</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div style="position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;animation:fadeInUp 0.8s 1.5s both;">
+      <span style="font-size:11px;letter-spacing:3px;color:var(--text-muted);text-transform:uppercase;">Scroll</span>
+      <div style="width:1px;height:48px;background:linear-gradient(to bottom,var(--orange),transparent);animation:scrollPulse 2s ease-in-out infinite;"></div>
+    </div>
+  </section>
+
+  <!-- ===================== TICKER =====================
+       Items are doubled in HTML so the CSS −50% translateX
+       creates a perfectly seamless infinite loop with no jump.
+  ================================================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-inner">
+      <!-- Set 1 -->
+      <span>GI Pipes</span><span>MS Pipes</span><span>PVC Pipes</span><span>HDPE Pipes</span>
+      <span>SS Pipes</span><span>Pipe Fittings</span><span>Bulk Supply</span><span>Fast Delivery</span>
+      <span>ISO Certified</span><span>Indore Based</span><span>Pan MP Supply</span><span>20+ Years</span>
+      <!-- Set 2 (identical duplicate for seamless loop) -->
+      <span>GI Pipes</span><span>MS Pipes</span><span>PVC Pipes</span><span>HDPE Pipes</span>
+      <span>SS Pipes</span><span>Pipe Fittings</span><span>Bulk Supply</span><span>Fast Delivery</span>
+      <span>ISO Certified</span><span>Indore Based</span><span>Pan MP Supply</span><span>20+ Years</span>
+    </div>
+  </div>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="stats-section">
+    <div class="container">
+      <div style="text-align:center;" class="reveal">
+        <div class="section-label" style="justify-content:center;">Our Numbers</div>
+        <h2 class="section-title">TRUSTED BY <span class="accent">THOUSANDS</span></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal stagger-1">
+          <div class="stat-icon">🏗️</div>
+          <div class="stat-num"><span class="counter" data-target="20">0</span><sup>+</sup></div>
+          <div class="stat-label">Years in Business</div>
+        </div>
+        <div class="stat-card reveal stagger-2">
+          <div class="stat-icon">📦</div>
+          <div class="stat-num"><span class="counter" data-target="500">0</span><sup>+</sup></div>
+          <div class="stat-label">Products Available</div>
+        </div>
+        <div class="stat-card reveal stagger-3">
+          <div class="stat-icon">🤝</div>
+          <div class="stat-num"><span class="counter" data-target="2500">0</span><sup>+</sup></div>
+          <div class="stat-label">Clients Served</div>
+        </div>
+        <div class="stat-card reveal stagger-4">
+          <div class="stat-icon">🗺️</div>
+          <div class="stat-num"><span class="counter" data-target="50">0</span><sup>+</sup></div>
+          <div class="stat-label">Cities Covered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY CHOOSE US ===================== -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Why Choose Us</div>
+      <h2 class="section-title reveal">BUILT ON <span class="accent">TRUST</span></h2>
+      <p class="section-sub reveal">Delivering excellence through quality, speed, and unmatched customer service since 2004.</p>
+      <div class="why-grid">
+        <div class="why-card reveal stagger-1"><span class="why-icon">🏅</span><h3 class="why-title">ISO Certified Products</h3><p class="why-text">All our pipes and fittings meet ISI and ISO standards, ensuring maximum durability and safety for every project.</p></div>
+        <div class="why-card reveal stagger-2"><span class="why-icon">⚡</span><h3 class="why-title">Fast Pan-MP Delivery</h3><p class="why-text">Same-day dispatch for orders placed before 2 PM. We deliver across all 52 districts of Madhya Pradesh.</p></div>
+        <div class="why-card reveal stagger-3"><span class="why-icon">💰</span><h3 class="why-title">Bulk Pricing Benefits</h3><p class="why-text">Competitive pricing on wholesale orders with special rates for contractors, builders, and government projects.</p></div>
+        <div class="why-card reveal stagger-4"><span class="why-icon">🔧</span><h3 class="why-title">Expert Consultation</h3><p class="why-text">Our technical team helps you select the right pipe grades and sizes for every residential or industrial project.</p></div>
+        <div class="why-card reveal stagger-5"><span class="why-icon">📋</span><h3 class="why-title">Complete Documentation</h3><p class="why-text">Full test certificates, mill reports, and compliance documents for every order — no questions asked.</p></div>
+        <div class="why-card reveal stagger-6"><span class="why-icon">🏪</span><h3 class="why-title">Massive Stock Always</h3><p class="why-text">10,000+ metric tons of pipe inventory ensures we never run out. Your project never gets delayed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCT CATEGORIES ===================== -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-label reveal">Our Range</div>
+      <h2 class="section-title reveal">PRODUCT <span class="accent">CATEGORIES</span></h2>
+      <div class="products-grid">
+        <div class="product-card reveal stagger-1">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=70" alt="GI Pipes" loading="lazy">
+          <div class="product-label-base">GI Pipes</div>
+          <div class="product-overlay"><div class="product-name">GI Pipes</div><div class="product-tag">IS:1239 | All Sizes</div><button class="product-view" onclick="location.href='projects.html'">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-2">
+          <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=70" alt="MS Pipes" loading="lazy">
+          <div class="product-label-base">MS Pipes</div>
+          <div class="product-overlay"><div class="product-name">MS Pipes</div><div class="product-tag">Heavy Duty | Structural</div><button class="product-view" onclick="location.href='projects.html'">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-3">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=70" alt="PVC Pipes" loading="lazy">
+          <div class="product-label-base">PVC Pipes</div>
+          <div class="product-overlay"><div class="product-name">PVC Pipes</div><div class="product-tag">Plumbing | Drainage</div><button class="product-view" onclick="location.href='projects.html'">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-4">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70" alt="HDPE Pipes" loading="lazy">
+          <div class="product-label-base">HDPE Pipes</div>
+          <div class="product-overlay"><div class="product-name">HDPE Pipes</div><div class="product-tag">Water Supply | Gas</div><button class="product-view" onclick="location.href='projects.html'">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-5">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=70" alt="SS Pipes" loading="lazy">
+          <div class="product-label-base">SS Pipes</div>
+          <div class="product-overlay"><div class="product-name">SS Pipes</div><div class="product-tag">304 | 316 Grade</div><button class="product-view" onclick="location.href='projects.html'">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-6">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70" alt="Fittings" loading="lazy">
+          <div class="product-label-base">Pipe Fittings</div>
+          <div class="product-overlay"><div class="product-name">Pipe Fittings</div><div class="product-tag">Elbows | Flanges | Tees</div><button class="product-view" onclick="location.href='projects.html'">View Details</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-label reveal">Client Reviews</div>
+      <h2 class="section-title reveal">WHAT THEY <span class="accent">SAY</span></h2>
+      <div class="testi-track-wrap">
+        <div class="testi-track">
+          <!-- Set 1 -->
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Supreme Pipes has been our go-to supplier for 5 years. Quality is consistent and delivery is always on time. Highly recommended for large infrastructure projects."</p>
+            <div class="testi-author"><div class="testi-avatar">RK</div><div><div class="testi-name">Rajesh Kumar</div><div class="testi-role">Site Engineer, Bhopal Housing Project</div></div></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Best pipe supplier in MP. Their pricing is competitive and the staff is very knowledgeable. They guided us perfectly for our water treatment plant project."</p>
+            <div class="testi-author"><div class="testi-avatar">AS</div><div><div class="testi-name">Anil Sharma</div><div class="testi-role">Contractor, Indore Smart City</div></div></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Ordered 500 metric tons of MS pipes for our factory. Supreme Pipes delivered on time with all documentation. Zero quality issues. Will order again."</p>
+            <div class="testi-author"><div class="testi-avatar">MP</div><div><div class="testi-name">Manish Patel</div><div class="testi-role">Plant Manager, Pithampur Industrial Area</div></div></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★☆</div>
+            <p class="testi-text">"The team at Supreme Pipes is always helpful. Even for small residential orders they treat you with respect. HDPE pipes quality was excellent."</p>
+            <div class="testi-author"><div class="testi-avatar">SG</div><div><div class="testi-name">Sunita Gupta</div><div class="testi-role">Builder, Ujjain</div></div></div>
+          </div>
+          <!-- Set 2 (Duplicated purely for seamless CSS infinity loop) -->
+          <div class="testi-card" aria-hidden="true">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Supreme Pipes has been our go-to supplier for 5 years. Quality is consistent and delivery is always on time. Highly recommended for large infrastructure projects."</p>
+            <div class="testi-author"><div class="testi-avatar">RK</div><div><div class="testi-name">Rajesh Kumar</div><div class="testi-role">Site Engineer, Bhopal Housing Project</div></div></div>
+          </div>
+          <div class="testi-card" aria-hidden="true">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Best pipe supplier in MP. Their pricing is competitive and the staff is very knowledgeable. They guided us perfectly for our water treatment plant project."</p>
+            <div class="testi-author"><div class="testi-avatar">AS</div><div><div class="testi-name">Anil Sharma</div><div class="testi-role">Contractor, Indore Smart City</div></div></div>
+          </div>
+          <div class="testi-card" aria-hidden="true">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Ordered 500 metric tons of MS pipes for our factory. Supreme Pipes delivered on time with all documentation. Zero quality issues. Will order again."</p>
+            <div class="testi-author"><div class="testi-avatar">MP</div><div><div class="testi-name">Manish Patel</div><div class="testi-role">Plant Manager, Pithampur Industrial Area</div></div></div>
+          </div>
+          <div class="testi-card" aria-hidden="true">
+            <div class="testi-stars">★★★★☆</div>
+            <p class="testi-text">"The team at Supreme Pipes is always helpful. Even for small residential orders they treat you with respect. HDPE pipes quality was excellent."</p>
+            <div class="testi-author"><div class="testi-avatar">SG</div><div><div class="testi-name">Sunita Gupta</div><div class="testi-role">Builder, Ujjain</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BANNER ===================== -->
+  <section>
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <div class="section-label" style="margin-bottom:8px;">Start Today</div>
+          <h2 class="cta-title">GET A <span>FREE</span><br>QUOTE NOW</h2>
+        </div>
+        <form class="cta-form" id="quote-form">
+          <input class="cta-input" type="text"  name="name"    placeholder="Your Name"      required>
+          <input class="cta-input" type="tel"   name="phone"   placeholder="Phone Number"   required>
+          <select class="cta-input" name="product">
+            <option value="" style="color:var(--text-muted)">Product Interest</option>
+            <option>GI Pipes</option>
+            <option>MS Pipes</option>
+            <option>PVC Pipes</option>
+            <option>HDPE Pipes</option>
+            <option>SS Pipes</option>
+            <option>Pipe Fittings</option>
+          </select>
+          <button class="btn-primary" type="submit">Send Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="reveal">
+          <a class="nav-logo" href="index.html" style="margin-bottom:16px;display:inline-flex;">
+            <div class="logo-icon">🔩</div>
+            <div class="logo-text">SUPREME <span>PIPES</span></div>
+          </a>
+          <p class="footer-tagline">India's trusted pipe supplier since 2004. Delivering quality GI, MS, PVC, HDPE, and SS pipes across Madhya Pradesh.</p>
+          <div class="footer-socials">
+            <a class="social-btn" href="#" title="LinkedIn">in</a>
+            <a class="social-btn" href="#" title="Instagram">📷</a>
+            <a class="social-btn" href="https://wa.me/919876543210" title="WhatsApp" target="_blank" rel="noopener">💬</a>
+            <a class="social-btn" href="#" title="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="reveal stagger-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a class="footer-link" href="index.html">Home</a>
+            <a class="footer-link" href="about.html">About Us</a>
+            <a class="footer-link" href="projects.html">Products</a>
+            <a class="footer-link" href="projects.html">Projects</a>
+            <a class="footer-link" href="contact.html">Contact Us</a>
+            <a class="footer-link" href="contact.html">Get a Quote</a>
+          </div>
+        </div>
+        <div class="reveal stagger-3">
+          <h4 class="footer-heading">Our Products</h4>
+          <div class="footer-tags">
+            <span class="footer-tag">GI Pipes</span>
+            <span class="footer-tag">MS Pipes</span>
+            <span class="footer-tag">PVC Pipes</span>
+            <span class="footer-tag">HDPE Pipes</span>
+            <span class="footer-tag">SS Pipes</span>
+            <span class="footer-tag">Pipe Fittings</span>
+            <span class="footer-tag">ERW Pipes</span>
+            <span class="footer-tag">Seamless Pipes</span>
+          </div>
+        </div>
+        <div class="reveal stagger-4">
+          <h4 class="footer-heading">Contact Info</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-row"><span class="footer-contact-icon">📍</span><span>123, Pipe Market, Rajwada Area, Indore, MP — 452001</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">✉️</span><span>info@supremepipes.in</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">🕐</span><span>Mon–Sat: 9AM – 7PM</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 Supreme Pipes, Indore. All rights reserved.</p>
+        <p class="footer-made">Made with <span>❤️</span> in <strong>Indore</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="whatsapp-float" href="https://wa.me/919876543210?text=Hello!%20I%20am%20interested%20in%20your%20pipe%20products." target="_blank" rel="noopener">
+    <span>💬</span>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Back to Top -->
+  <div id="back-top">↑</div>
+
+  <!-- Theme Toggle -->
+  <button id="theme-toggle" title="Switch to Light Mode">☀️</button>
+
+  <script src="main.js"></script>
+</body>
+</html>

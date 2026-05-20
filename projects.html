@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects & Products | Supreme Pipes — Indore</title>
+  <meta name="description" content="Explore Supreme Pipes' project portfolio and full product catalog. GI, MS, PVC, HDPE, SS pipes and fittings for all construction needs in Madhya Pradesh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html">
+      <div class="logo-icon">🔩</div>
+      <div class="logo-text">SUPREME <span>PIPES</span></div>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link active" href="projects.html">Projects</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </div>
+    <a class="nav-cta" href="contact.html">Get a Quote</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="nav-link" href="index.html" onclick="toggleMenu()">Home</a>
+    <a class="nav-link" href="about.html" onclick="toggleMenu()">About</a>
+    <a class="nav-link active" href="projects.html" onclick="toggleMenu()">Projects</a>
+    <a class="nav-link" href="contact.html" onclick="toggleMenu()">Contact</a>
+    <a class="nav-cta" style="margin-top:16px;text-align:center" href="contact.html">Get a Quote</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background:linear-gradient(135deg,rgba(5,8,13,0.92) 0%,rgba(15,21,32,0.7) 100%),url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1400&q=80') center/cover no-repeat;"></div>
+    <div class="page-hero-content">
+      <h1 class="page-hero-title">PROJECTS &amp;<br><span>PRODUCTS</span></h1>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Our Work</div>
+      <h2 class="section-title reveal">PROJECT <span class="accent">GALLERY</span></h2>
+      <p class="section-sub reveal">Filter by category to explore our completed projects across Madhya Pradesh.</p>
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">All Projects</button>
+        <button class="filter-btn" onclick="filterGallery('residential', this)">Residential</button>
+        <button class="filter-btn" onclick="filterGallery('commercial', this)">Commercial</button>
+        <button class="filter-btn" onclick="filterGallery('industrial', this)">Industrial</button>
+        <button class="filter-btn" onclick="filterGallery('infrastructure', this)">Infrastructure</button>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-card reveal stagger-1" data-cat="residential">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70" alt="Shree Residency" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Shree Residency Complex</div><div class="gallery-meta">📍 Vijay Nagar, Indore</div><span class="gallery-type">Residential</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-2" data-cat="industrial">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=70" alt="Factory" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Pithampur Factory Complex</div><div class="gallery-meta">📍 Pithampur Industrial Area</div><span class="gallery-type">Industrial</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-3" data-cat="infrastructure">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70" alt="Water Network" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Smart City Water Network</div><div class="gallery-meta">📍 Indore Smart City</div><span class="gallery-type">Infrastructure</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-4" data-cat="commercial">
+          <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=70" alt="Mall" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Treasure Island Mall</div><div class="gallery-meta">📍 M.G. Road, Indore</div><span class="gallery-type">Commercial</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-5" data-cat="residential">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=70" alt="Apartments" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Green City Apartments</div><div class="gallery-meta">📍 Scheme 54, Indore</div><span class="gallery-type">Residential</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-6" data-cat="infrastructure">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=70" alt="Pipeline" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Gas Pipeline Project</div><div class="gallery-meta">📍 Bhopal–Indore Corridor</div><span class="gallery-type">Infrastructure</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-1" data-cat="commercial">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=70" alt="Office" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Corporate Office Tower</div><div class="gallery-meta">📍 Super Corridor, Indore</div><span class="gallery-type">Commercial</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-2" data-cat="industrial">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=70" alt="Pharma" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Pharma Plant Piping</div><div class="gallery-meta">📍 Dewas Industrial Zone</div><span class="gallery-type">Industrial</span></div>
+        </div>
+        <div class="gallery-card reveal stagger-3" data-cat="residential">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=70" alt="Villa" loading="lazy">
+          <div class="gallery-overlay"><div class="gallery-title">Royal Villas Township</div><div class="gallery-meta">📍 Rau, Indore</div><span class="gallery-type">Residential</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT CATALOG -->
+  <section style="background:var(--bg-card);">
+    <div class="container">
+      <div class="section-label reveal">Full Catalog</div>
+      <h2 class="section-title reveal">OUR <span class="accent">PRODUCTS</span></h2>
+      <p class="section-sub reveal">Click "Enquire Now" on any product to send us your requirements.</p>
+      <div class="catalog-grid">
+        <div class="catalog-card reveal stagger-1">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">🔩</div>
+            <div class="catalog-name">GI Pipes</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">IS:1239</span><span class="spec-tag">½" – 6"</span>
+              <span class="spec-tag">Light/Medium/Heavy</span><span class="spec-tag">Galvanized</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+        <div class="catalog-card reveal stagger-2">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">⚙️</div>
+            <div class="catalog-name">MS Pipes</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">IS:3589</span><span class="spec-tag">6" – 36"</span>
+              <span class="spec-tag">ERW</span><span class="spec-tag">SAW</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+        <div class="catalog-card reveal stagger-3">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">🟡</div>
+            <div class="catalog-name">PVC Pipes</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">IS:4985</span><span class="spec-tag">½" – 12"</span>
+              <span class="spec-tag">SWR</span><span class="spec-tag">UPVC</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+        <div class="catalog-card reveal stagger-4">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">🔵</div>
+            <div class="catalog-name">HDPE Pipes</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">IS:4984</span><span class="spec-tag">20mm – 630mm</span>
+              <span class="spec-tag">PE63/PE80/PE100</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+        <div class="catalog-card reveal stagger-5">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">✨</div>
+            <div class="catalog-name">SS Pipes</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">Grade 304</span><span class="spec-tag">Grade 316</span>
+              <span class="spec-tag">Seamless</span><span class="spec-tag">Food Grade</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+        <div class="catalog-card reveal stagger-6">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">🔗</div>
+            <div class="catalog-name">Pipe Fittings</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">Elbows</span><span class="spec-tag">Tees</span>
+              <span class="spec-tag">Flanges</span><span class="spec-tag">Reducers</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+        <div class="catalog-card reveal stagger-1">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">🌊</div>
+            <div class="catalog-name">CPVC Pipes</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">Hot Water</span><span class="spec-tag">Chlorine Resistant</span>
+              <span class="spec-tag">½" – 4"</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+        <div class="catalog-card reveal stagger-2">
+          <div class="catalog-stripe"></div>
+          <div class="catalog-body">
+            <div class="catalog-icon">🏗️</div>
+            <div class="catalog-name">Structural Sections</div>
+            <div class="catalog-specs">
+              <span class="spec-tag">Square</span><span class="spec-tag">Rectangular</span>
+              <span class="spec-tag">Round Hollow</span>
+            </div>
+            <button class="catalog-btn" onclick="location.href='contact.html'">Enquire Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND PARTNERS -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Partnerships</div>
+      <h2 class="section-title reveal">BRAND <span class="accent">PARTNERS</span></h2>
+      <p class="section-sub reveal">We are authorized dealers and stockists of India's top pipe manufacturers.</p>
+      <div class="brands-strip reveal">
+        <div class="brands-label">Authorized Dealers &amp; Stockists</div>
+        <div class="brands-track">
+          <span class="brand-logo">TATA Steel</span>
+          <span class="brand-logo">JSW Steel</span>
+          <span class="brand-logo">SAIL Pipes</span>
+          <span class="brand-logo">Supreme Industries</span>
+          <span class="brand-logo">Finolex Pipes</span>
+          <span class="brand-logo">Prince Pipes</span>
+          <span class="brand-logo">Ashirvad Pipes</span>
+          <span class="brand-logo">Surya Roshni</span>
+          <span class="brand-logo">TATA Steel</span>
+          <span class="brand-logo">JSW Steel</span>
+          <span class="brand-logo">SAIL Pipes</span>
+          <span class="brand-logo">Supreme Industries</span>
+          <span class="brand-logo">Finolex Pipes</span>
+          <span class="brand-logo">Prince Pipes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="video-section">
+    <div class="container">
+      <div class="section-label reveal">Inside Supreme Pipes</div>
+      <h2 class="section-title reveal">OUR <span class="accent">FACILITY</span></h2>
+      <p class="section-sub reveal">Take a virtual tour of our 50,000 sq ft warehouse and operations in Indore.</p>
+      <div class="video-wrap reveal">
+        <img class="video-thumb" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1200&q=70" alt="Warehouse" loading="lazy">
+        <!-- Replace the src below with your actual YouTube embed URL -->
+        <button class="play-btn" onclick="openVideo()">▶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="reveal">
+          <a class="nav-logo" href="index.html" style="margin-bottom:16px;display:inline-flex;">
+            <div class="logo-icon">🔩</div>
+            <div class="logo-text">SUPREME <span>PIPES</span></div>
+          </a>
+          <p class="footer-tagline">India's trusted pipe supplier since 2004. Delivering quality GI, MS, PVC, HDPE, and SS pipes across Madhya Pradesh.</p>
+          <div class="footer-socials">
+            <a class="social-btn" href="#" title="LinkedIn">in</a>
+            <a class="social-btn" href="#" title="Instagram">📷</a>
+            <a class="social-btn" href="https://wa.me/919876543210" target="_blank" title="WhatsApp">💬</a>
+            <a class="social-btn" href="#" title="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="reveal stagger-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a class="footer-link" href="index.html">Home</a>
+            <a class="footer-link" href="about.html">About Us</a>
+            <a class="footer-link" href="projects.html">Products</a>
+            <a class="footer-link" href="contact.html">Contact Us</a>
+            <a class="footer-link" href="contact.html">Get a Quote</a>
+          </div>
+        </div>
+        <div class="reveal stagger-3">
+          <h4 class="footer-heading">Our Products</h4>
+          <div class="footer-tags">
+            <span class="footer-tag">GI Pipes</span><span class="footer-tag">MS Pipes</span><span class="footer-tag">PVC Pipes</span>
+            <span class="footer-tag">HDPE Pipes</span><span class="footer-tag">SS Pipes</span><span class="footer-tag">Pipe Fittings</span>
+          </div>
+        </div>
+        <div class="reveal stagger-4">
+          <h4 class="footer-heading">Contact Info</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-row"><span class="footer-contact-icon">📍</span><span>123, Pipe Market, Rajwada Area, Indore, MP — 452001</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">✉️</span><span>info@supremepipes.in</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">🕐</span><span>Mon–Sat: 9AM – 7PM</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 Supreme Pipes, Indore. All rights reserved.</p>
+        <p class="footer-made">Made with <span>❤️</span> in <strong>Indore</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919876543210?text=Hello!%20I%20am%20interested%20in%20your%20pipe%20products." target="_blank">
+    <span>💬</span><span class="wa-tooltip">Chat with us!</span>
+  </a>
+  <div id="back-top">↑</div>
+
+  <script src="main.js"></script>
+  <script>
+    function openVideo() {
+      // Replace this URL with your actual YouTube video embed link
+      const youtubeUrl = 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID';
+      window.open(youtubeUrl, '_blank');
+    }
+  </script>
+</body>
+</html>

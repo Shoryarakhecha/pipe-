@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Supreme Pipes — Indore</title>
+  <meta name="description" content="Learn about Supreme Pipes — Indore's premier pipe supplier since 2004. Our story, mission, values, and the team behind MP's most trusted pipe supply company.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html">
+      <div class="logo-icon">🔩</div>
+      <div class="logo-text">SUPREME <span>PIPES</span></div>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="about.html">About</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </div>
+    <a class="nav-cta" href="contact.html">Get a Quote</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="nav-link" href="index.html" onclick="toggleMenu()">Home</a>
+    <a class="nav-link active" href="about.html" onclick="toggleMenu()">About</a>
+    <a class="nav-link" href="projects.html" onclick="toggleMenu()">Projects</a>
+    <a class="nav-link" href="contact.html" onclick="toggleMenu()">Contact</a>
+    <a class="nav-cta" style="margin-top:16px;text-align:center" href="contact.html">Get a Quote</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background:linear-gradient(135deg,rgba(5,8,13,0.9) 0%,rgba(15,21,32,0.7) 100%),url('https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=1400&q=80') center/cover no-repeat;"></div>
+    <div class="page-hero-content">
+      <h1 class="page-hero-title">OUR <span>STORY</span><br>&amp; MISSION</h1>
+    </div>
+  </div>
+
+  <!-- ABOUT SPLIT -->
+  <section>
+    <div class="container">
+      <div class="about-split">
+        <div class="about-img-wrap reveal-left">
+          <img class="about-img" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=700&q=80" alt="Supreme Pipes Warehouse" loading="lazy">
+          <div class="about-img-badge">20<small>YEARS</small></div>
+        </div>
+        <div class="about-text reveal-right">
+          <div class="section-label">Who We Are</div>
+          <h2 class="section-title">INDORE'S <span class="accent">MOST TRUSTED</span> PIPE SUPPLIER</h2>
+          <p>Founded in 2004 in the heart of Indore, Supreme Pipes started as a small pipe trading company with a simple belief — quality should never be compromised. What began as a 2,000 sq ft warehouse has grown into a 50,000 sq ft state-of-the-art facility serving thousands of clients across Madhya Pradesh.</p>
+          <p>We stock and supply every grade of industrial and plumbing pipes — from GI and MS pipes for structural projects to PVC, HDPE, and stainless steel pipes for water supply, gas, and specialty applications. With over 500 SKUs in stock and same-day dispatch capability, we are the preferred choice of contractors, builders, and government agencies.</p>
+          <p>Our mission is simple: to deliver the right pipe, at the right price, to the right place — every single time.</p>
+          <div class="about-btn-group">
+            <a class="btn-primary" href="contact.html">Contact Us</a>
+            <a class="btn-ghost" href="projects.html">Our Products</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section style="background:var(--bg-card);">
+    <div class="container">
+      <div class="section-label reveal">Our Journey</div>
+      <h2 class="section-title reveal">MILESTONES <span class="accent">TIMELINE</span></h2>
+      <div class="timeline reveal">
+        <div class="timeline-track">
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2004</div><div class="timeline-event">Founded in Indore with a small 2,000 sq ft warehouse and 3 employees.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2008</div><div class="timeline-event">Expanded to 15,000 sq ft. Started supplying to government infrastructure projects.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2012</div><div class="timeline-event">Achieved ISO 9001 certification. Crossed the 1,000 happy clients milestone.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2016</div><div class="timeline-event">Pan-MP expansion. Delivery network extended to 50+ cities and towns.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2020</div><div class="timeline-event">New 50,000 sq ft warehouse inaugurated. Digital ordering system launched.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2024</div><div class="timeline-event">Celebrating 20 years. 2,500+ clients, 500+ products, 50+ cities covered.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES (Flip Cards) -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Core Values</div>
+      <h2 class="section-title reveal">WHAT DRIVES <span class="accent">US</span></h2>
+      <p class="section-sub reveal">Hover over each card to see what we stand for.</p>
+      <div class="values-grid">
+        <div class="flip-card reveal stagger-1"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">🎯</div><h3 class="flip-front-title">Quality First</h3></div><div class="flip-back"><p class="flip-back-text">We never compromise on product quality. Every pipe is tested to meet ISI and ISO standards before it leaves our warehouse.</p></div></div></div>
+        <div class="flip-card reveal stagger-2"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">🤝</div><h3 class="flip-front-title">Integrity</h3></div><div class="flip-back"><p class="flip-back-text">Honest pricing, transparent business practices, and genuine after-sales support. We build relationships based on trust.</p></div></div></div>
+        <div class="flip-card reveal stagger-3"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">⚡</div><h3 class="flip-front-title">Reliability</h3></div><div class="flip-back"><p class="flip-back-text">When we commit to a delivery date, we deliver. Our on-time delivery rate is over 98% backed by our large inventory.</p></div></div></div>
+        <div class="flip-card reveal stagger-4"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">❤️</div><h3 class="flip-front-title">Customer First</h3></div><div class="flip-back"><p class="flip-back-text">Every decision starts with: "What's best for our customer?" From product selection to after-sales support.</p></div></div></div>
+        <div class="flip-card reveal stagger-5"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">🌱</div><h3 class="flip-front-title">Sustainability</h3></div><div class="flip-back"><p class="flip-back-text">We promote eco-friendly pipe options like HDPE and CPVC that reduce water loss and support green construction.</p></div></div></div>
+        <div class="flip-card reveal stagger-6"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">🚀</div><h3 class="flip-front-title">Innovation</h3></div><div class="flip-back"><p class="flip-back-text">Constantly upgrading our inventory with new materials and pipe technologies to meet evolving construction demands.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section style="background:var(--bg-card);">
+    <div class="container">
+      <div class="section-label reveal">The People</div>
+      <h2 class="section-title reveal">MEET OUR <span class="accent">TEAM</span></h2>
+      <div class="team-grid">
+        <div class="team-card reveal stagger-1">
+          <img class="team-img" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=70" alt="Ramesh Agarwal" loading="lazy">
+          <div class="team-info"><div class="team-name">Ramesh Agarwal</div><div class="team-role">Founder & Director</div></div>
+        </div>
+        <div class="team-card reveal stagger-2">
+          <img class="team-img" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=70" alt="Priya Sharma" loading="lazy">
+          <div class="team-info"><div class="team-name">Priya Sharma</div><div class="team-role">Sales Manager</div></div>
+        </div>
+        <div class="team-card reveal stagger-3">
+          <img class="team-img" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=70" alt="Suresh Malhotra" loading="lazy">
+          <div class="team-info"><div class="team-name">Suresh Malhotra</div><div class="team-role">Logistics Head</div></div>
+        </div>
+        <div class="team-card reveal stagger-4">
+          <img class="team-img" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=70" alt="Vikram Joshi" loading="lazy">
+          <div class="team-info"><div class="team-name">Vikram Joshi</div><div class="team-role">Technical Expert</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Find Us</div>
+      <h2 class="section-title reveal">VISIT OUR <span class="accent">STORE</span></h2>
+      <p class="section-sub reveal">123, Pipe Market, Rajwada Area, Indore, Madhya Pradesh — 452001</p>
+      <div class="maps-wrap reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117943.45566584!2d75.7849305!3d22.7195687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1714000000000!5m2!1sen!2sin" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="reveal">
+          <a class="nav-logo" href="index.html" style="margin-bottom:16px;display:inline-flex;">
+            <div class="logo-icon">🔩</div>
+            <div class="logo-text">SUPREME <span>PIPES</span></div>
+          </a>
+          <p class="footer-tagline">India's trusted pipe supplier since 2004. Delivering quality GI, MS, PVC, HDPE, and SS pipes across Madhya Pradesh.</p>
+          <div class="footer-socials">
+            <a class="social-btn" href="#" title="LinkedIn">in</a>
+            <a class="social-btn" href="#" title="Instagram">📷</a>
+            <a class="social-btn" href="https://wa.me/919876543210" target="_blank" title="WhatsApp">💬</a>
+            <a class="social-btn" href="#" title="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="reveal stagger-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a class="footer-link" href="index.html">Home</a>
+            <a class="footer-link" href="about.html">About Us</a>
+            <a class="footer-link" href="projects.html">Products</a>
+            <a class="footer-link" href="contact.html">Contact Us</a>
+            <a class="footer-link" href="contact.html">Get a Quote</a>
+          </div>
+        </div>
+        <div class="reveal stagger-3">
+          <h4 class="footer-heading">Our Products</h4>
+          <div class="footer-tags">
+            <span class="footer-tag">GI Pipes</span><span class="footer-tag">MS Pipes</span><span class="footer-tag">PVC Pipes</span>
+            <span class="footer-tag">HDPE Pipes</span><span class="footer-tag">SS Pipes</span><span class="footer-tag">Pipe Fittings</span>
+          </div>
+        </div>
+        <div class="reveal stagger-4">
+          <h4 class="footer-heading">Contact Info</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-row"><span class="footer-contact-icon">📍</span><span>123, Pipe Market, Rajwada Area, Indore, MP — 452001</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">✉️</span><span>info@supremepipes.in</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">🕐</span><span>Mon–Sat: 9AM – 7PM</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 Supreme Pipes, Indore. All rights reserved.</p>
+        <p class="footer-made">Made with <span>❤️</span> in <strong>Indore</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919876543210?text=Hello!%20I%20am%20interested%20in%20your%20pipe%20products." target="_blank">
+    <span>💬</span><span class="wa-tooltip">Chat with us!</span>
+  </a>
+  <div id="back-top">↑</div>
+
+  <script src="main.js"></script>
+  <button id="theme-toggle" title="Switch to Light Mode">☀️</button>
+</body>
+</html>

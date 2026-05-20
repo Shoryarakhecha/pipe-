@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Supreme Pipes — Indore</title>
+  <meta name="description" content="Contact Supreme Pipes in Indore. Request a free quote, call us, or visit our warehouse. We supply GI, MS, PVC, HDPE, SS pipes across Madhya Pradesh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <a class="nav-logo" href="index.html">
+      <div class="logo-icon">🔩</div>
+      <div class="logo-text">SUPREME <span>PIPES</span></div>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <a class="nav-link active" href="contact.html">Contact</a>
+    </div>
+    <a class="nav-cta" href="contact.html">Get a Quote</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="nav-link" href="index.html" onclick="toggleMenu()">Home</a>
+    <a class="nav-link" href="about.html" onclick="toggleMenu()">About</a>
+    <a class="nav-link" href="projects.html" onclick="toggleMenu()">Projects</a>
+    <a class="nav-link active" href="contact.html" onclick="toggleMenu()">Contact</a>
+    <a class="nav-cta" style="margin-top:16px;text-align:center" href="contact.html">Get a Quote</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background:linear-gradient(135deg,rgba(5,8,13,0.92) 0%,rgba(15,21,32,0.7) 100%),url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1400&q=80') center/cover no-repeat;"></div>
+    <div class="page-hero-content">
+      <h1 class="page-hero-title">GET IN <span>TOUCH</span></h1>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div>
+          <div class="section-label reveal">Send Message</div>
+          <h2 class="section-title reveal" style="font-size:clamp(28px,4vw,48px)">REQUEST A <span class="accent">QUOTE</span></h2>
+          <p class="section-sub reveal" style="margin-bottom:32px;">Fill in your requirements and our team will get back to you within 2 hours.</p>
+
+          <div class="contact-form-wrap reveal">
+            <!--
+              Web3Forms Integration:
+              1. Go to https://web3forms.com
+              2. Enter your email and get a free access key
+              3. Replace "YOUR_ACCESS_KEY_HERE" below with your key
+              4. Done! Form submissions will arrive in your email.
+            -->
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+              <input type="hidden" name="subject" value="New Enquiry from Supreme Pipes Website">
+              <input type="hidden" name="from_name" value="Supreme Pipes Website">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="fname">Full Name *</label>
+                  <input class="form-input" type="text" id="fname" name="name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="fphone">Phone Number *</label>
+                  <input class="form-input" type="tel" id="fphone" name="phone" placeholder="+91 98765 43210" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="femail">Email Address</label>
+                <input class="form-input" type="email" id="femail" name="email" placeholder="you@example.com">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="fcity">City</label>
+                  <input class="form-input" type="text" id="fcity" name="city" placeholder="Your city">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="fproduct">Product Interest</label>
+                  <select class="form-select form-input" id="fproduct" name="product">
+                    <option value="">Select a product</option>
+                    <option>GI Pipes</option>
+                    <option>MS Pipes</option>
+                    <option>PVC Pipes</option>
+                    <option>HDPE Pipes</option>
+                    <option>SS Pipes (304/316)</option>
+                    <option>CPVC Pipes</option>
+                    <option>Pipe Fittings</option>
+                    <option>Multiple Products</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="fmsg">Message / Requirements</label>
+                <textarea class="form-textarea form-input" id="fmsg" name="message" placeholder="Describe your project requirements, quantities needed, sizes, delivery location..."></textarea>
+              </div>
+
+              <!-- Honeypot for spam protection -->
+              <input type="checkbox" name="botcheck" style="display:none;">
+
+              <button type="submit" class="btn-primary" style="width:100%;text-align:center;display:block;">
+                Send Enquiry →
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- INFO PANEL -->
+        <div class="contact-info-panel reveal-right">
+
+          <div>
+            <div class="section-label">Reach Us</div>
+            <h2 class="section-title" style="font-size:clamp(28px,4vw,48px);margin-bottom:24px;">CONTACT <span class="accent">INFO</span></h2>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-row">
+              <div class="contact-info-icon">📍</div>
+              <div>
+                <div class="contact-info-text">Address</div>
+                <div class="contact-info-val">123, Pipe Market, Rajwada Area,<br>Indore, Madhya Pradesh — 452001</div>
+              </div>
+            </div>
+            <div class="contact-info-row">
+              <div class="contact-info-icon">📞</div>
+              <div>
+                <div class="contact-info-text">Phone</div>
+                <div class="contact-info-val"><a href="tel:+919876543210" style="color:var(--white);">+91 98765 43210</a></div>
+              </div>
+            </div>
+            <div class="contact-info-row">
+              <div class="contact-info-icon">✉️</div>
+              <div>
+                <div class="contact-info-text">Email</div>
+                <div class="contact-info-val"><a href="mailto:info@supremepipes.in" style="color:var(--white);">info@supremepipes.in</a></div>
+              </div>
+            </div>
+            <div class="contact-info-row">
+              <div class="contact-info-icon">🕐</div>
+              <div>
+                <div class="contact-info-text">Business Hours</div>
+                <div class="contact-info-val">Mon–Sat: 9:00 AM – 7:00 PM<br><span style="font-size:13px;color:var(--text-muted);">Sunday: By appointment only</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp CTA -->
+          <a class="btn-primary btn-whatsapp" href="https://wa.me/919876543210?text=Hello!%20I%20am%20interested%20in%20your%20pipe%20products.%20Please%20send%20me%20a%20quote." target="_blank">
+            <span style="font-size:20px;">💬</span> Chat on WhatsApp
+          </a>
+
+          <!-- Quick Quote Info -->
+          <div class="contact-info-card">
+            <h4 style="font-family:var(--font-head);font-size:16px;font-weight:700;color:var(--white);margin-bottom:16px;">Why Call Us?</h4>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-body);">
+                <span style="color:var(--orange);font-weight:700;margin-top:1px;">✓</span>
+                <span>Free technical consultation for your project</span>
+              </div>
+              <div style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-body);">
+                <span style="color:var(--orange);font-weight:700;margin-top:1px;">✓</span>
+                <span>Instant price quote for all pipe grades</span>
+              </div>
+              <div style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-body);">
+                <span style="color:var(--orange);font-weight:700;margin-top:1px;">✓</span>
+                <span>Same-day dispatch on available stock</span>
+              </div>
+              <div style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--text-body);">
+                <span style="color:var(--orange);font-weight:700;margin-top:1px;">✓</span>
+                <span>Credit facility for trusted contractors</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="maps-wrap" style="height:250px;margin-top:0;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117943.45566584!2d75.7849305!3d22.7195687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1714000000000!5m2!1sen!2sin" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTRA INFO STRIP -->
+  <section style="background:var(--bg-card);padding:clamp(40px,5vw,60px) 5%;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;text-align:center;">
+        <div class="reveal stagger-1">
+          <div style="font-size:48px;margin-bottom:12px;">⚡</div>
+          <h4 style="font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--white);margin-bottom:8px;">2-Hour Response</h4>
+          <p style="font-size:14px;color:var(--text-muted);">We respond to all enquiries within 2 working hours during business hours.</p>
+        </div>
+        <div class="reveal stagger-2">
+          <div style="font-size:48px;margin-bottom:12px;">🚛</div>
+          <h4 style="font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--white);margin-bottom:8px;">Same-Day Dispatch</h4>
+          <p style="font-size:14px;color:var(--text-muted);">Orders confirmed before 2 PM are dispatched on the same business day.</p>
+        </div>
+        <div class="reveal stagger-3">
+          <div style="font-size:48px;margin-bottom:12px;">💳</div>
+          <h4 style="font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--white);margin-bottom:8px;">Easy Payment</h4>
+          <p style="font-size:14px;color:var(--text-muted);">Pay via NEFT, RTGS, UPI, cheque, or avail credit terms for regular buyers.</p>
+        </div>
+        <div class="reveal stagger-4">
+          <div style="font-size:48px;margin-bottom:12px;">📄</div>
+          <h4 style="font-family:var(--font-head);font-size:20px;font-weight:700;color:var(--white);margin-bottom:8px;">Full Documentation</h4>
+          <p style="font-size:14px;color:var(--text-muted);">GST invoices, test certificates, and mill reports provided with every order.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="reveal">
+          <a class="nav-logo" href="index.html" style="margin-bottom:16px;display:inline-flex;">
+            <div class="logo-icon">🔩</div>
+            <div class="logo-text">SUPREME <span>PIPES</span></div>
+          </a>
+          <p class="footer-tagline">India's trusted pipe supplier since 2004. Delivering quality GI, MS, PVC, HDPE, and SS pipes across Madhya Pradesh.</p>
+          <div class="footer-socials">
+            <a class="social-btn" href="#" title="LinkedIn">in</a>
+            <a class="social-btn" href="#" title="Instagram">📷</a>
+            <a class="social-btn" href="https://wa.me/919876543210" target="_blank" title="WhatsApp">💬</a>
+            <a class="social-btn" href="#" title="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="reveal stagger-2">
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a class="footer-link" href="index.html">Home</a>
+            <a class="footer-link" href="about.html">About Us</a>
+            <a class="footer-link" href="projects.html">Products</a>
+            <a class="footer-link" href="contact.html">Contact Us</a>
+            <a class="footer-link" href="contact.html">Get a Quote</a>
+          </div>
+        </div>
+        <div class="reveal stagger-3">
+          <h4 class="footer-heading">Our Products</h4>
+          <div class="footer-tags">
+            <span class="footer-tag">GI Pipes</span><span class="footer-tag">MS Pipes</span><span class="footer-tag">PVC Pipes</span>
+            <span class="footer-tag">HDPE Pipes</span><span class="footer-tag">SS Pipes</span><span class="footer-tag">Pipe Fittings</span>
+          </div>
+        </div>
+        <div class="reveal stagger-4">
+          <h4 class="footer-heading">Contact Info</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-row"><span class="footer-contact-icon">📍</span><span>123, Pipe Market, Rajwada Area, Indore, MP — 452001</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">✉️</span><span>info@supremepipes.in</span></div>
+            <div class="footer-contact-row"><span class="footer-contact-icon">🕐</span><span>Mon–Sat: 9AM – 7PM</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 Supreme Pipes, Indore. All rights reserved.</p>
+        <p class="footer-made">Made with <span>❤️</span> in <strong>Indore</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919876543210?text=Hello!%20I%20am%20interested%20in%20your%20pipe%20products." target="_blank">
+    <span>💬</span><span class="wa-tooltip">Chat with us!</span>
+  </a>
+  <div id="back-top">↑</div>
+
+  <script src="main.js"></script>
+  <button id="theme-toggle" title="Switch to Light Mode">☀️</button>
+</body>
+</html>

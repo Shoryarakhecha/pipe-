@@ -1,0 +1,1516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supreme Pipes | Premium Pipe Supplier — Indore</title>
+<meta name="description" content="Supreme Pipes — India's trusted pipe supplier based in Indore. GI, MS, PVC, HDPE, SS pipes and fittings for residential, commercial and industrial projects.">
+<meta property="og:title" content="Supreme Pipes | Premium Pipe Supplier — Indore">
+<meta property="og:description" content="Strength you can rely on. Premium pipe supply across Madhya Pradesh.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-void: #05080d;
+  --bg-dark: #0a0f1a;
+  --bg-card: #0f1520;
+  --bg-glass: rgba(15,21,32,0.85);
+  --orange: #ff6b2b;
+  --orange-glow: rgba(255,107,43,0.35);
+  --gold: #f5a623;
+  --steel: #4fc3f7;
+  --chrome: #b0bec5;
+  --white: #ffffff;
+  --text-body: #cfd8dc;
+  --text-muted: #78909c;
+  --border: rgba(255,107,43,0.15);
+  --border-bright: rgba(255,107,43,0.4);
+  --font-head: 'Rajdhani', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+  --font-display: 'Bebas Neue', cursive;
+  --transition: all 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+  --glow: 0 0 30px rgba(255,107,43,0.3);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; overflow-x: hidden; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-void);
+  color: var(--text-body);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* ---- CUSTOM CURSOR ---- */
+#cursor-dot {
+  width: 8px; height: 8px;
+  background: var(--orange);
+  border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 99999;
+  transition: transform 0.1s ease;
+  box-shadow: 0 0 10px var(--orange);
+}
+#cursor-ring {
+  width: 36px; height: 36px;
+  border: 1.5px solid var(--orange);
+  border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 99998;
+  transition: transform 0.12s ease, width 0.3s ease, height 0.3s ease, opacity 0.3s ease;
+  opacity: 0.6;
+}
+body.hovering #cursor-ring { width: 56px; height: 56px; opacity: 1; }
+
+/* ---- SCROLL PROGRESS ---- */
+#scroll-progress {
+  position: fixed; top: 0; left: 0; height: 2px;
+  background: linear-gradient(90deg, var(--orange), var(--gold));
+  z-index: 9999; width: 0%;
+  box-shadow: 0 0 8px var(--orange);
+  transition: width 0.1s linear;
+}
+
+/* ---- NAVBAR ---- */
+nav {
+  position: fixed; top: 0; left: 0; width: 100%;
+  z-index: 1000;
+  padding: 0 5%;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 72px;
+  backdrop-filter: blur(24px);
+  background: rgba(5,8,13,0.75);
+  border-bottom: 1px solid var(--border);
+  transition: var(--transition);
+  animation: navSlideDown 0.7s cubic-bezier(0.25,0.46,0.45,0.94) both;
+}
+@keyframes navSlideDown {
+  from { transform: translateY(-100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+nav.scrolled {
+  background: rgba(5,8,13,0.96);
+  border-bottom: 1px solid var(--border-bright);
+  box-shadow: 0 4px 40px rgba(255,107,43,0.1);
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 10px;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 38px; height: 38px;
+  background: linear-gradient(135deg, var(--orange), var(--gold));
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  animation: logoFlicker 3s ease-in-out infinite;
+}
+@keyframes logoFlicker {
+  0%,100% { box-shadow: 0 0 12px var(--orange-glow); }
+  50% { box-shadow: 0 0 24px rgba(245,166,35,0.5); }
+}
+.logo-text { font-family: var(--font-head); font-size: 22px; font-weight: 700; color: var(--white); letter-spacing: 1px; }
+.logo-text span { color: var(--orange); }
+.nav-links { display: flex; align-items: center; gap: 8px; }
+.nav-link {
+  color: var(--chrome);
+  text-decoration: none;
+  font-family: var(--font-head);
+  font-size: 15px; font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  position: relative;
+  transition: var(--transition);
+  letter-spacing: 0.5px;
+}
+.nav-link::after {
+  content: ''; position: absolute;
+  bottom: 2px; left: 50%; transform: translateX(-50%);
+  width: 0; height: 2px;
+  background: var(--orange);
+  border-radius: 2px;
+  transition: width 0.3s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+.nav-link:hover, .nav-link.active { color: var(--white); }
+.nav-link:hover::after, .nav-link.active::after { width: 60%; }
+.nav-link.active::before {
+  content: '';
+  position: absolute; top: -2px; left: 50%; transform: translateX(-50%);
+  width: 6px; height: 6px;
+  background: var(--orange);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--orange);
+}
+.nav-cta {
+  background: transparent;
+  border: 1.5px solid var(--orange);
+  color: var(--orange);
+  font-family: var(--font-head);
+  font-size: 14px; font-weight: 600;
+  padding: 8px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: var(--transition);
+  position: relative; overflow: hidden;
+  text-decoration: none;
+}
+.nav-cta::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, var(--orange), var(--gold));
+  transform: translateX(-100%);
+  transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+  z-index: -1;
+}
+.nav-cta:hover { color: var(--white); border-color: transparent; box-shadow: var(--glow); }
+.nav-cta:hover::before { transform: translateX(0); }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--chrome); border-radius: 2px; transition: var(--transition); }
+.hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); background: var(--orange); }
+.hamburger.open span:nth-child(2) { opacity: 0; transform: translateX(-10px); }
+.hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); background: var(--orange); }
+.mobile-menu {
+  display: none;
+  position: fixed; top: 72px; right: 0;
+  width: 280px; height: calc(100vh - 72px);
+  background: rgba(5,8,13,0.97);
+  backdrop-filter: blur(24px);
+  border-left: 1px solid var(--border);
+  padding: 2rem;
+  flex-direction: column; gap: 8px;
+  transform: translateX(100%);
+  transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+  z-index: 999;
+}
+.mobile-menu.open { transform: translateX(0); }
+.mobile-menu .nav-link { display: block; padding: 12px 16px; font-size: 18px; }
+
+/* ---- PAGE SYSTEM ---- */
+.page { display: none; padding-top: 72px; min-height: 100vh; }
+.page.active { display: block; }
+
+/* ---- HERO ---- */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex; align-items: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(135deg, rgba(5,8,13,0.92) 0%, rgba(15,21,32,0.6) 60%, rgba(5,8,13,0.85) 100%),
+    url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1600&q=80') center/cover no-repeat;
+  animation: heroPan 20s ease-in-out infinite alternate;
+}
+@keyframes heroPan {
+  from { transform: scale(1.05) translateX(-20px); }
+  to { transform: scale(1.12) translateX(20px); }
+}
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  padding: 0 5%;
+  width: 100%;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,107,43,0.12);
+  border: 1px solid var(--border-bright);
+  padding: 6px 16px; border-radius: 50px;
+  font-size: 12px; font-weight: 500; color: var(--orange);
+  letter-spacing: 2px; text-transform: uppercase;
+  margin-bottom: 24px;
+  animation: fadeInUp 0.8s 0.2s both, floatUD 4s 1s ease-in-out infinite;
+}
+@keyframes floatUD {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.hero-badge::before { content: '●'; font-size: 8px; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(56px, 8vw, 110px);
+  line-height: 0.95;
+  color: var(--white);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.hero-title .line {
+  display: block;
+  animation: revealLine 0.8s cubic-bezier(0.25,0.46,0.45,0.94) both;
+}
+.hero-title .line:nth-child(1) { animation-delay: 0.4s; }
+.hero-title .line:nth-child(2) { animation-delay: 0.6s; color: var(--orange); text-shadow: 0 0 40px rgba(255,107,43,0.4); }
+.hero-title .line:nth-child(3) { animation-delay: 0.8s; }
+@keyframes revealLine {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.hero-sub {
+  font-size: clamp(16px, 2vw, 20px);
+  color: var(--chrome);
+  max-width: 560px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  animation: fadeInUp 0.8s 1s both;
+}
+.hero-btns {
+  display: flex; gap: 16px; flex-wrap: wrap;
+  animation: fadeInUp 0.8s 1.2s both;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--orange), var(--gold));
+  color: var(--white);
+  border: none;
+  font-family: var(--font-head); font-size: 15px; font-weight: 600;
+  padding: 14px 32px; border-radius: 8px;
+  cursor: pointer; letter-spacing: 1px; text-transform: uppercase;
+  transition: var(--transition);
+  text-decoration: none;
+  display: inline-block;
+  position: relative; overflow: hidden;
+}
+.btn-primary::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+  transform: translateX(-100%) skewX(-15deg);
+  transition: transform 0.5s ease;
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(255,107,43,0.4); }
+.btn-primary:hover::after { transform: translateX(200%) skewX(-15deg); }
+.btn-ghost {
+  background: transparent;
+  color: var(--white);
+  border: 1.5px solid rgba(255,255,255,0.25);
+  font-family: var(--font-head); font-size: 15px; font-weight: 600;
+  padding: 14px 32px; border-radius: 8px;
+  cursor: pointer; letter-spacing: 1px; text-transform: uppercase;
+  transition: var(--transition);
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-ghost:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-3px); }
+.hero-scroll {
+  position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  animation: fadeInUp 0.8s 1.5s both;
+}
+.hero-scroll span { font-size: 11px; letter-spacing: 3px; color: var(--text-muted); text-transform: uppercase; }
+.scroll-line { width: 1px; height: 48px; background: linear-gradient(to bottom, var(--orange), transparent); animation: scrollPulse 2s ease-in-out infinite; }
+@keyframes scrollPulse { 0%,100% { opacity: 0.3; transform: scaleY(0.8); } 50% { opacity: 1; transform: scaleY(1.2); } }
+
+/* ---- TICKER ---- */
+.ticker { background: var(--orange); padding: 12px 0; overflow: hidden; position: relative; }
+.ticker-inner { display: flex; gap: 48px; white-space: nowrap; animation: tickerMove 25s linear infinite; }
+.ticker-inner span { font-family: var(--font-head); font-size: 13px; font-weight: 600; color: var(--white); letter-spacing: 2px; text-transform: uppercase; }
+.ticker-inner span::before { content: '◆ '; }
+@keyframes tickerMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ---- SECTIONS ---- */
+section { padding: clamp(60px, 8vw, 100px) 5%; }
+.section-label {
+  font-size: 11px; font-weight: 600; letter-spacing: 4px;
+  color: var(--orange); text-transform: uppercase;
+  margin-bottom: 12px;
+  display: flex; align-items: center; gap: 12px;
+}
+.section-label::before { content: ''; width: 32px; height: 1px; background: var(--orange); display: block; }
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 64px);
+  color: var(--white);
+  line-height: 1.0;
+  margin-bottom: 16px;
+}
+.section-sub {
+  font-size: clamp(15px, 1.8vw, 17px);
+  color: var(--text-muted);
+  max-width: 560px;
+  line-height: 1.8;
+}
+.container { max-width: 1200px; margin: 0 auto; }
+
+/* ---- STATS ---- */
+.stats-section { background: var(--bg-card); }
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-top: 48px;
+}
+.stat-card {
+  background: var(--bg-dark);
+  padding: 40px 32px;
+  text-align: center;
+  transition: var(--transition);
+  border-right: 1px solid var(--border);
+  position: relative; overflow: hidden;
+}
+.stat-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--orange), transparent);
+  transform: scaleX(0);
+  transition: transform 0.5s ease;
+}
+.stat-card:hover::before { transform: scaleX(1); }
+.stat-card:hover { background: rgba(255,107,43,0.05); }
+.stat-icon { font-size: 36px; margin-bottom: 12px; }
+.stat-num { font-family: var(--font-display); font-size: 56px; color: var(--orange); line-height: 1; }
+.stat-num sup { font-family: var(--font-head); font-size: 24px; vertical-align: super; }
+.stat-label { font-size: 14px; color: var(--text-muted); margin-top: 8px; letter-spacing: 1px; text-transform: uppercase; }
+
+/* ---- WHY US ---- */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 56px;
+}
+.why-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px 28px;
+  transition: var(--transition);
+  position: relative; overflow: hidden;
+  transform-style: preserve-3d;
+}
+.why-card::after {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--orange), var(--gold));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.why-card:hover { transform: translateY(-8px); box-shadow: 0 24px 60px rgba(0,0,0,0.4), var(--glow); border-color: var(--border-bright); }
+.why-card:hover::after { transform: scaleX(1); }
+.why-icon { font-size: 40px; margin-bottom: 20px; display: block; }
+.why-title { font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 12px; }
+.why-text { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+
+/* ---- PRODUCTS ---- */
+.products-section { background: var(--bg-dark); }
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 56px;
+}
+.product-card {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  height: 280px;
+  cursor: pointer;
+}
+.product-card img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);
+  filter: brightness(0.6);
+}
+.product-card:hover img { transform: scale(1.1); filter: brightness(0.4); }
+.product-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(255,107,43,0.9), transparent 60%);
+  opacity: 0; transition: opacity 0.4s ease;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 24px;
+}
+.product-card:hover .product-overlay { opacity: 1; }
+.product-name { font-family: var(--font-head); font-size: 22px; font-weight: 700; color: var(--white); }
+.product-label-base {
+  position: absolute; bottom: 20px; left: 24px;
+  font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--white);
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  transition: opacity 0.3s ease;
+}
+.product-card:hover .product-label-base { opacity: 0; }
+.product-tag {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 4px 12px; border-radius: 50px;
+  font-size: 12px; color: var(--white);
+  margin-top: 8px;
+}
+.product-view { 
+  margin-top: 16px; 
+  background: var(--white); 
+  color: var(--orange); 
+  border: none; 
+  padding: 8px 20px; 
+  border-radius: 6px; 
+  font-family: var(--font-head); 
+  font-size: 13px; font-weight: 700; 
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  width: fit-content;
+}
+
+/* ---- TESTIMONIALS ---- */
+.testimonials-section { overflow: hidden; }
+.testi-track { display: flex; gap: 24px; margin-top: 48px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 16px; scrollbar-width: none; }
+.testi-track::-webkit-scrollbar { display: none; }
+.testi-card {
+  min-width: 340px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--orange);
+  border-radius: 16px;
+  padding: 32px;
+  scroll-snap-align: start;
+  transition: var(--transition);
+}
+.testi-card:hover { border-color: var(--orange); box-shadow: var(--glow); transform: translateY(-4px); }
+.testi-stars { color: var(--gold); font-size: 18px; margin-bottom: 16px; letter-spacing: 2px; }
+.testi-text { font-size: 15px; color: var(--text-body); line-height: 1.7; font-style: italic; margin-bottom: 20px; }
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--orange), var(--gold)); display: flex; align-items: center; justify-content: center; font-family: var(--font-head); font-size: 16px; font-weight: 700; color: var(--white); }
+.testi-name { font-family: var(--font-head); font-size: 16px; color: var(--white); }
+.testi-role { font-size: 12px; color: var(--text-muted); }
+
+/* ---- CTA BANNER ---- */
+.cta-banner {
+  background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-dark) 50%, rgba(255,107,43,0.08) 100%);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: clamp(40px, 6vw, 64px);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 40px; flex-wrap: wrap;
+  position: relative; overflow: hidden;
+}
+.cta-banner::before {
+  content: '';
+  position: absolute; right: -100px; top: -100px;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(255,107,43,0.15), transparent 70%);
+  pointer-events: none;
+}
+.cta-title { font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px); color: var(--white); }
+.cta-title span { color: var(--orange); }
+.cta-form { display: flex; gap: 12px; flex-wrap: wrap; flex: 1; min-width: 300px; }
+.cta-input {
+  flex: 1; min-width: 140px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border);
+  color: var(--white);
+  font-family: var(--font-body); font-size: 14px;
+  padding: 12px 16px; border-radius: 8px;
+  outline: none; transition: var(--transition);
+}
+.cta-input:focus { border-color: var(--orange); box-shadow: 0 0 0 3px rgba(255,107,43,0.15); }
+.cta-input::placeholder { color: var(--text-muted); }
+
+/* ---- ABOUT PAGE ---- */
+.page-hero {
+  height: 50vh; min-height: 360px;
+  display: flex; align-items: center;
+  position: relative; overflow: hidden;
+}
+.page-hero-bg {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(5,8,13,0.9) 0%, rgba(15,21,32,0.7) 100%),
+    url('https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=1400&q=80') center/cover no-repeat;
+}
+.page-hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 0 5%; width: 100%; }
+.page-hero-title { font-family: var(--font-display); font-size: clamp(52px, 8vw, 96px); color: var(--white); line-height: 0.95; }
+.page-hero-title span { color: var(--orange); }
+.breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 16px; letter-spacing: 1px; }
+.breadcrumb span { color: var(--orange); }
+
+.about-split {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+  margin-top: 0;
+}
+.about-img-wrap { position: relative; }
+.about-img {
+  width: 100%; border-radius: 16px;
+  filter: brightness(0.85);
+  transition: var(--transition);
+}
+.about-img-wrap:hover .about-img { filter: brightness(1); }
+.about-img-badge {
+  position: absolute; bottom: -20px; right: -20px;
+  background: linear-gradient(135deg, var(--orange), var(--gold));
+  border-radius: 12px; padding: 20px 24px;
+  font-family: var(--font-display); font-size: 48px; color: var(--white);
+  line-height: 1;
+  box-shadow: 0 20px 40px rgba(255,107,43,0.3);
+}
+.about-img-badge small { display: block; font-family: var(--font-body); font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; }
+.about-text p { font-size: 16px; color: var(--text-body); line-height: 1.8; margin-bottom: 20px; }
+
+/* ---- TIMELINE ---- */
+.timeline { margin-top: 80px; }
+.timeline-track {
+  position: relative;
+  display: flex; gap: 0;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scrollbar-width: none;
+}
+.timeline-track::before {
+  content: '';
+  position: absolute; top: 20px; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--orange), var(--gold), var(--orange));
+}
+.timeline-item { min-width: 200px; flex: 1; padding: 60px 20px 0; position: relative; }
+.timeline-dot {
+  position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
+  width: 16px; height: 16px;
+  background: var(--orange);
+  border-radius: 50%;
+  border: 3px solid var(--bg-void);
+  box-shadow: 0 0 12px var(--orange);
+}
+.timeline-year { font-family: var(--font-display); font-size: 28px; color: var(--orange); }
+.timeline-event { font-size: 14px; color: var(--text-body); line-height: 1.6; margin-top: 8px; }
+
+/* ---- VALUES FLIP ---- */
+.values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 56px; }
+.flip-card { height: 220px; perspective: 1000px; cursor: pointer; }
+.flip-inner { position: relative; width: 100%; height: 100%; transition: transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94); transform-style: preserve-3d; }
+.flip-card:hover .flip-inner { transform: rotateY(180deg); }
+.flip-front, .flip-back { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px; border: 1px solid var(--border); }
+.flip-front { background: var(--bg-card); }
+.flip-back { background: linear-gradient(135deg, var(--orange), var(--gold)); transform: rotateY(180deg); border-color: transparent; }
+.flip-front-icon { font-size: 44px; margin-bottom: 12px; }
+.flip-front-title { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--white); }
+.flip-back-text { font-size: 14px; color: var(--white); text-align: center; line-height: 1.7; }
+
+/* ---- TEAM ---- */
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-top: 56px; }
+.team-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden;
+  transition: var(--transition);
+}
+.team-card:hover { transform: translateY(-8px); border-color: var(--border-bright); box-shadow: var(--glow); }
+.team-img {
+  width: 100%; height: 200px; object-fit: cover;
+  filter: grayscale(30%); transition: var(--transition);
+}
+.team-card:hover .team-img { filter: grayscale(0%); }
+.team-info { padding: 20px; }
+.team-name { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+.team-role { font-size: 13px; color: var(--orange); letter-spacing: 1px; text-transform: uppercase; }
+
+/* ---- PROJECTS PAGE ---- */
+.filter-bar { display: flex; gap: 12px; flex-wrap: wrap; margin: 48px 0 32px; }
+.filter-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: var(--font-head); font-size: 14px;
+  padding: 8px 20px; border-radius: 50px;
+  cursor: pointer; transition: var(--transition);
+  letter-spacing: 0.5px;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--white);
+  box-shadow: 0 4px 20px rgba(255,107,43,0.3);
+}
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.gallery-card {
+  border-radius: 16px; overflow: hidden;
+  position: relative; height: 300px; cursor: pointer;
+  transition: var(--transition);
+}
+.gallery-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+.gallery-card:hover img { transform: scale(1.1); }
+.gallery-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(5,8,13,0.95) 0%, transparent 50%);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 24px;
+  transform: translateY(20px); opacity: 0;
+  transition: var(--transition);
+}
+.gallery-card:hover .gallery-overlay { transform: translateY(0); opacity: 1; }
+.gallery-title { font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--white); }
+.gallery-meta { font-size: 13px; color: var(--chrome); margin-top: 4px; }
+.gallery-type { display: inline-block; background: var(--orange); color: var(--white); font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 50px; margin-top: 8px; letter-spacing: 1px; text-transform: uppercase; }
+
+/* ---- CATALOG ---- */
+.catalog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 56px; }
+.catalog-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden;
+  transition: var(--transition);
+}
+.catalog-card:hover { transform: translateY(-6px); border-color: var(--border-bright); box-shadow: var(--glow); }
+.catalog-stripe { height: 4px; background: linear-gradient(90deg, var(--orange), var(--gold)); }
+.catalog-body { padding: 24px; }
+.catalog-icon { font-size: 36px; margin-bottom: 16px; }
+.catalog-name { font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 12px; }
+.catalog-specs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.spec-tag { background: rgba(255,107,43,0.1); border: 1px solid var(--border); color: var(--chrome); font-size: 12px; padding: 3px 10px; border-radius: 50px; }
+.catalog-btn {
+  width: 100%; background: transparent; border: 1px solid var(--orange);
+  color: var(--orange); font-family: var(--font-head); font-size: 14px; font-weight: 600;
+  padding: 10px; border-radius: 8px; cursor: pointer;
+  transition: var(--transition); letter-spacing: 1px; text-transform: uppercase;
+}
+.catalog-btn:hover { background: var(--orange); color: var(--white); box-shadow: 0 8px 24px rgba(255,107,43,0.3); }
+
+/* ---- BRANDS ---- */
+.brands-strip {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px; padding: 32px; overflow: hidden;
+  margin-top: 56px;
+}
+.brands-label { font-size: 12px; color: var(--text-muted); letter-spacing: 2px; text-align: center; text-transform: uppercase; margin-bottom: 24px; }
+.brands-track { display: flex; gap: 48px; animation: tickerMove 20s linear infinite; }
+.brand-logo { font-family: var(--font-head); font-size: 20px; font-weight: 700; color: var(--text-muted); white-space: nowrap; transition: var(--transition); }
+.brand-logo:hover { color: var(--orange); }
+
+/* ---- VIDEO ---- */
+.video-section { background: var(--bg-card); }
+.video-wrap {
+  margin-top: 48px; border-radius: 20px; overflow: hidden;
+  border: 1px solid var(--border); position: relative;
+  aspect-ratio: 16/9; background: var(--bg-dark);
+  display: flex; align-items: center; justify-content: center;
+}
+.video-thumb { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; opacity: 0.5; }
+.play-btn {
+  position: relative; z-index: 2;
+  width: 80px; height: 80px;
+  background: linear-gradient(135deg, var(--orange), var(--gold));
+  border-radius: 50%; border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; color: var(--white);
+  transition: var(--transition);
+  animation: playPulse 2s ease-in-out infinite;
+}
+.play-btn:hover { transform: scale(1.1); }
+@keyframes playPulse {
+  0%,100% { box-shadow: 0 0 0 0 rgba(255,107,43,0.5); }
+  50% { box-shadow: 0 0 0 20px rgba(255,107,43,0); }
+}
+
+/* ---- CONTACT PAGE ---- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 56px; }
+.contact-form-wrap {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 20px; padding: 40px;
+}
+.form-group { margin-bottom: 20px; }
+.form-label { display: block; font-size: 13px; color: var(--chrome); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+.form-input, .form-select, .form-textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  color: var(--white);
+  font-family: var(--font-body); font-size: 15px;
+  padding: 12px 16px; border-radius: 10px;
+  outline: none; transition: var(--transition);
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(255,107,43,0.15), 0 0 20px rgba(255,107,43,0.1);
+  background: rgba(255,107,43,0.03);
+}
+.form-textarea { resize: vertical; min-height: 120px; }
+.form-select { appearance: none; }
+.form-select option { background: var(--bg-card); }
+.form-input::placeholder, .form-textarea::placeholder { color: var(--text-muted); }
+.contact-info { display: flex; flex-direction: column; gap: 24px; }
+.contact-info-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 16px; padding: 28px;
+  transition: var(--transition);
+}
+.contact-info-card:hover { border-color: var(--border-bright); }
+.contact-info-row { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 16px; }
+.contact-info-row:last-child { margin-bottom: 0; }
+.contact-info-icon { width: 44px; height: 44px; background: rgba(255,107,43,0.1); border: 1px solid var(--border); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.contact-info-text { font-size: 14px; color: var(--text-muted); }
+.contact-info-val { font-size: 16px; color: var(--white); font-weight: 500; }
+.maps-wrap { border-radius: 16px; overflow: hidden; border: 1px solid var(--border); height: 300px; }
+.maps-wrap iframe { width: 100%; height: 100%; border: none; filter: invert(0.9) hue-rotate(180deg) brightness(0.8); }
+.whatsapp-float {
+  position: fixed; bottom: 32px; right: 32px;
+  width: 56px; height: 56px;
+  background: #25D366;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 26px; text-decoration: none; color: var(--white);
+  box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+  z-index: 999;
+  animation: waPulse 2s ease-in-out infinite;
+  transition: var(--transition);
+}
+.whatsapp-float:hover { transform: scale(1.1); }
+@keyframes waPulse {
+  0%,100% { box-shadow: 0 8px 24px rgba(37,211,102,0.4), 0 0 0 0 rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 8px 24px rgba(37,211,102,0.4), 0 0 0 16px rgba(37,211,102,0); }
+}
+.wa-tooltip {
+  position: absolute; right: 64px; background: var(--bg-card);
+  border: 1px solid var(--border); border-radius: 8px;
+  padding: 6px 14px; font-size: 13px; color: var(--white);
+  white-space: nowrap; opacity: 0; transform: translateX(8px);
+  transition: var(--transition); pointer-events: none;
+  font-family: var(--font-body);
+}
+.whatsapp-float:hover .wa-tooltip { opacity: 1; transform: translateX(0); }
+
+/* ---- FOOTER ---- */
+footer {
+  background: linear-gradient(180deg, var(--bg-card) 0%, #000 100%);
+  border-top: 1px solid var(--border-bright);
+  padding: 64px 5% 0;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+.footer-brand .logo-text { font-size: 26px; }
+.footer-tagline { font-size: 14px; color: var(--text-muted); margin-top: 12px; line-height: 1.7; max-width: 260px; }
+.footer-socials { display: flex; gap: 12px; margin-top: 20px; }
+.social-btn {
+  width: 40px; height: 40px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border);
+  border-radius: 8px; display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); text-decoration: none; font-size: 18px;
+  transition: var(--transition);
+}
+.social-btn:hover { background: var(--orange); border-color: var(--orange); color: var(--white); transform: translateY(-3px) rotate(10deg); box-shadow: 0 8px 20px rgba(255,107,43,0.3); }
+.footer-heading { font-family: var(--font-head); font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 20px; letter-spacing: 1px; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-link {
+  color: var(--text-muted); text-decoration: none; font-size: 14px;
+  display: flex; align-items: center; gap: 8px;
+  transition: var(--transition);
+}
+.footer-link::before { content: '→'; color: var(--orange); font-size: 12px; transform: translateX(-4px); opacity: 0; transition: var(--transition); }
+.footer-link:hover { color: var(--white); padding-left: 8px; }
+.footer-link:hover::before { opacity: 1; transform: translateX(0); }
+.footer-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer-tag {
+  background: rgba(255,107,43,0.08); border: 1px solid var(--border);
+  color: var(--chrome); font-size: 12px; padding: 4px 12px; border-radius: 50px;
+  cursor: default; transition: var(--transition);
+}
+.footer-tag:hover { background: rgba(255,107,43,0.2); border-color: var(--orange); color: var(--white); transform: scale(1.05); }
+.footer-contact { display: flex; flex-direction: column; gap: 12px; }
+.footer-contact-row { display: flex; gap: 10px; font-size: 14px; color: var(--text-muted); align-items: flex-start; }
+.footer-contact-icon { color: var(--orange); font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding: 20px 0;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer-copy { font-size: 13px; color: var(--text-muted); }
+.footer-made { font-size: 13px; color: var(--text-muted); }
+.footer-made span { color: #ff6b6b; }
+.footer-made strong { color: var(--orange); }
+
+/* ---- BACK TO TOP ---- */
+#back-top {
+  position: fixed; bottom: 100px; right: 32px;
+  width: 44px; height: 44px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 10px; display: none; align-items: center; justify-content: center;
+  color: var(--orange); font-size: 20px; cursor: pointer;
+  transition: var(--transition); z-index: 998;
+}
+#back-top.show { display: flex; }
+#back-top:hover { background: var(--orange); color: var(--white); transform: translateY(-4px); border-color: var(--orange); }
+
+/* ---- ANIMATIONS ---- */
+@keyframes fadeInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94); }
+.reveal-left.visible { opacity: 1; transform: translateX(0); }
+.reveal-right { opacity: 0; transform: translateX(40px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94); }
+.reveal-right.visible { opacity: 1; transform: translateX(0); }
+.stagger-1 { transition-delay: 0.1s; }
+.stagger-2 { transition-delay: 0.2s; }
+.stagger-3 { transition-delay: 0.3s; }
+.stagger-4 { transition-delay: 0.4s; }
+.stagger-5 { transition-delay: 0.5s; }
+.stagger-6 { transition-delay: 0.6s; }
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1024px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .about-split { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+  .mobile-menu { display: flex; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .cta-banner { flex-direction: column; }
+  .about-img-badge { bottom: -10px; right: -10px; padding: 14px 18px; font-size: 36px; }
+  .timeline-track { gap: 0; }
+  .timeline-item { min-width: 160px; }
+}
+@media (max-width: 480px) {
+  .hero-btns { flex-direction: column; }
+  .btn-primary, .btn-ghost { text-align: center; }
+  .cta-form { flex-direction: column; }
+  .whatsapp-float { bottom: 20px; right: 20px; }
+  #back-top { bottom: 88px; right: 20px; }
+}
+</style>
+</head>
+<body>
+
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+<div id="scroll-progress"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a class="nav-logo" href="#" onclick="showPage('home')">
+    <div class="logo-icon">🔩</div>
+    <div class="logo-text">SUPREME <span>PIPES</span></div>
+  </a>
+  <div class="nav-links">
+    <a class="nav-link active" href="#" onclick="showPage('home',this)">Home</a>
+    <a class="nav-link" href="#" onclick="showPage('about',this)">About</a>
+    <a class="nav-link" href="#" onclick="showPage('projects',this)">Projects</a>
+    <a class="nav-link" href="#" onclick="showPage('contact',this)">Contact</a>
+  </div>
+  <a class="nav-cta" href="#" onclick="showPage('contact')">Get a Quote</a>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a class="nav-link" href="#" onclick="showPage('home',this);toggleMenu()">Home</a>
+  <a class="nav-link" href="#" onclick="showPage('about',this);toggleMenu()">About</a>
+  <a class="nav-link" href="#" onclick="showPage('projects',this);toggleMenu()">Projects</a>
+  <a class="nav-link" href="#" onclick="showPage('contact',this);toggleMenu()">Contact</a>
+  <a class="nav-cta" style="margin-top:16px;text-align:center" href="#" onclick="showPage('contact');toggleMenu()">Get a Quote</a>
+</div>
+
+<!-- ==================== HOME PAGE ==================== -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🏆 ISO Certified Supplier — Indore</div>
+      <h1 class="hero-title">
+        <span class="line">SUPREME</span>
+        <span class="line">QUALITY.</span>
+        <span class="line">UNMATCHED</span>
+        <span class="line" style="animation-delay:1s">SUPPLY.</span>
+      </h1>
+      <p class="hero-sub">India's most trusted pipe supplier serving Madhya Pradesh. GI, MS, PVC, HDPE, and stainless steel — we deliver strength you can build on.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="#" onclick="showPage('projects')">Explore Products</a>
+        <a class="btn-ghost" href="#" onclick="showPage('contact')">Contact Us</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-inner" id="ticker-content">
+      <span>GI Pipes</span><span>MS Pipes</span><span>PVC Pipes</span><span>HDPE Pipes</span>
+      <span>SS Pipes</span><span>Pipe Fittings</span><span>Bulk Supply</span><span>Fast Delivery</span>
+      <span>ISO Certified</span><span>Indore Based</span><span>Pan MP Supply</span><span>20+ Years</span>
+      <span>GI Pipes</span><span>MS Pipes</span><span>PVC Pipes</span><span>HDPE Pipes</span>
+      <span>SS Pipes</span><span>Pipe Fittings</span><span>Bulk Supply</span><span>Fast Delivery</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div style="text-align:center" class="reveal">
+        <div class="section-label" style="justify-content:center">Our Numbers</div>
+        <h2 class="section-title">TRUSTED BY <span style="color:var(--orange)">THOUSANDS</span></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal stagger-1"><div class="stat-icon">🏗️</div><div class="stat-num"><span class="counter" data-target="20">0</span><sup>+</sup></div><div class="stat-label">Years in Business</div></div>
+        <div class="stat-card reveal stagger-2"><div class="stat-icon">📦</div><div class="stat-num"><span class="counter" data-target="500">0</span><sup>+</sup></div><div class="stat-label">Products Available</div></div>
+        <div class="stat-card reveal stagger-3"><div class="stat-icon">🤝</div><div class="stat-num"><span class="counter" data-target="2500">0</span><sup>+</sup></div><div class="stat-label">Clients Served</div></div>
+        <div class="stat-card reveal stagger-4"><div class="stat-icon">🗺️</div><div class="stat-num"><span class="counter" data-target="50">0</span><sup>+</sup></div><div class="stat-label">Cities Covered</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Why Choose Us</div>
+      <h2 class="section-title reveal">BUILT ON <span style="color:var(--orange)">TRUST</span></h2>
+      <p class="section-sub reveal">Delivering excellence through quality, speed, and unmatched customer service since 2004.</p>
+      <div class="why-grid">
+        <div class="why-card reveal stagger-1"><span class="why-icon">🏅</span><h3 class="why-title">ISO Certified Products</h3><p class="why-text">All our pipes and fittings meet ISI and ISO standards, ensuring maximum durability and safety.</p></div>
+        <div class="why-card reveal stagger-2"><span class="why-icon">⚡</span><h3 class="why-title">Fast Pan-MP Delivery</h3><p class="why-text">Same-day dispatch for orders placed before 2 PM. We deliver across all of Madhya Pradesh.</p></div>
+        <div class="why-card reveal stagger-3"><span class="why-icon">💰</span><h3 class="why-title">Bulk Pricing Benefits</h3><p class="why-text">Competitive pricing on wholesale orders with special rates for contractors and builders.</p></div>
+        <div class="why-card reveal stagger-4"><span class="why-icon">🔧</span><h3 class="why-title">Expert Consultation</h3><p class="why-text">Our technical team helps you select the right pipe grades and sizes for every project.</p></div>
+        <div class="why-card reveal stagger-5"><span class="why-icon">📋</span><h3 class="why-title">Complete Documentation</h3><p class="why-text">Full test certificates, mill reports, and compliance documents for every order supplied.</p></div>
+        <div class="why-card reveal stagger-6"><span class="why-icon">🏪</span><h3 class="why-title">Large Stock Available</h3><p class="why-text">Massive warehouse inventory ensures we never run out. 10,000+ metric tons always in stock.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS PREVIEW -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-label reveal">Our Range</div>
+      <h2 class="section-title reveal">PRODUCT <span style="color:var(--orange)">CATEGORIES</span></h2>
+      <div class="products-grid">
+        <div class="product-card reveal stagger-1">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=70" alt="GI Pipes" loading="lazy">
+          <div class="product-label-base">GI Pipes</div>
+          <div class="product-overlay"><div class="product-name">GI Pipes</div><div class="product-tag">IS:1239 | All Sizes</div><button class="product-view">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-2">
+          <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=70" alt="MS Pipes" loading="lazy">
+          <div class="product-label-base">MS Pipes</div>
+          <div class="product-overlay"><div class="product-name">MS Pipes</div><div class="product-tag">Heavy Duty | Structural</div><button class="product-view">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-3">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=70" alt="PVC Pipes" loading="lazy">
+          <div class="product-label-base">PVC Pipes</div>
+          <div class="product-overlay"><div class="product-name">PVC Pipes</div><div class="product-tag">Plumbing | Drainage</div><button class="product-view">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-4">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70" alt="HDPE Pipes" loading="lazy">
+          <div class="product-label-base">HDPE Pipes</div>
+          <div class="product-overlay"><div class="product-name">HDPE Pipes</div><div class="product-tag">Water Supply | Gas</div><button class="product-view">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-5">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=70" alt="SS Pipes" loading="lazy">
+          <div class="product-label-base">SS Pipes</div>
+          <div class="product-overlay"><div class="product-name">SS Pipes</div><div class="product-tag">304 | 316 Grade</div><button class="product-view">View Details</button></div>
+        </div>
+        <div class="product-card reveal stagger-6">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70" alt="Fittings" loading="lazy">
+          <div class="product-label-base">Pipe Fittings</div>
+          <div class="product-overlay"><div class="product-name">Pipe Fittings</div><div class="product-tag">Elbows | Flanges | Tees</div><button class="product-view">View Details</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-label reveal">Client Reviews</div>
+      <h2 class="section-title reveal">WHAT THEY <span style="color:var(--orange)">SAY</span></h2>
+      <div class="testi-track">
+        <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"Supreme Pipes has been our go-to supplier for 5 years. Quality is consistent and delivery is always on time. Highly recommended for large infrastructure projects."</p><div class="testi-author"><div class="testi-avatar">RK</div><div><div class="testi-name">Rajesh Kumar</div><div class="testi-role">Site Engineer, Bhopal Housing Project</div></div></div></div>
+        <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"Best pipe supplier in MP. Their pricing is competitive and the staff is very knowledgeable. They guided us perfectly for our water treatment plant project."</p><div class="testi-author"><div class="testi-avatar">AS</div><div><div class="testi-name">Anil Sharma</div><div class="testi-role">Contractor, Indore Smart City</div></div></div></div>
+        <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"Ordered 500 metric tons of MS pipes for our factory. Supreme Pipes delivered on time with all documentation. Zero quality issues. Will order again."</p><div class="testi-author"><div class="testi-avatar">MP</div><div><div class="testi-name">Manish Patel</div><div class="testi-role">Plant Manager, Pithampur Industrial Area</div></div></div></div>
+        <div class="testi-card"><div class="testi-stars">★★★★☆</div><p class="testi-text">"The team at Supreme Pipes is always helpful. Even for small residential orders they treat you with respect. HDPE pipes quality was excellent."</p><div class="testi-author"><div class="testi-avatar">SG</div><div><div class="testi-name">Sunita Gupta</div><div class="testi-role">Builder, Ujjain</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section>
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <div class="section-label" style="margin-bottom:8px">Start Today</div>
+          <h2 class="cta-title">GET A <span>FREE</span><br>QUOTE NOW</h2>
+        </div>
+        <div class="cta-form">
+          <input class="cta-input" type="text" placeholder="Your Name">
+          <input class="cta-input" type="tel" placeholder="Phone Number">
+          <select class="cta-input" style="color:var(--text-muted)"><option value="">Product Interest</option><option>GI Pipes</option><option>MS Pipes</option><option>PVC Pipes</option><option>HDPE Pipes</option><option>SS Pipes</option><option>Pipe Fittings</option></select>
+          <button class="btn-primary" onclick="alert('Thank you! We will call you shortly.')">Send Request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ==================== ABOUT PAGE ==================== -->
+<div class="page" id="page-about">
+
+  <div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">Home / <span>About Us</span></div>
+      <h1 class="page-hero-title">OUR <span>STORY</span><br>& MISSION</h1>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="about-split">
+        <div class="about-img-wrap reveal-left">
+          <img class="about-img" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=700&q=80" alt="Supreme Pipes Warehouse">
+          <div class="about-img-badge">20<small>YEARS</small></div>
+        </div>
+        <div class="about-text reveal-right">
+          <div class="section-label">Who We Are</div>
+          <h2 class="section-title">INDORE'S <span style="color:var(--orange)">MOST TRUSTED</span> PIPE SUPPLIER</h2>
+          <p>Founded in 2004 in the heart of Indore, Supreme Pipes started as a small pipe trading company with a simple belief — quality should never be compromised. What began as a 2,000 sq ft warehouse has grown into a 50,000 sq ft state-of-the-art facility serving thousands of clients across Madhya Pradesh.</p>
+          <p>We stock and supply every grade of industrial and plumbing pipes — from GI and MS pipes for structural projects to PVC, HDPE, and stainless steel pipes for water supply, gas, and specialty applications. With over 500 SKUs in stock and same-day dispatch capability, we are the preferred choice of contractors, builders, and government agencies.</p>
+          <p>Our mission is simple: to deliver the right pipe, at the right price, to the right place — every single time.</p>
+          <div style="display:flex;gap:16px;margin-top:32px;flex-wrap:wrap;">
+            <a class="btn-primary" href="#" onclick="showPage('contact')">Contact Us</a>
+            <a class="btn-ghost" href="#" onclick="showPage('projects')">Our Products</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section style="background:var(--bg-card)">
+    <div class="container">
+      <div class="section-label reveal">Our Journey</div>
+      <h2 class="section-title reveal">MILESTONES <span style="color:var(--orange)">TIMELINE</span></h2>
+      <div class="timeline reveal">
+        <div class="timeline-track">
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2004</div><div class="timeline-event">Founded in Indore with a small 2,000 sq ft warehouse and 3 employees.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2008</div><div class="timeline-event">Expanded to 15,000 sq ft. Started supplying to government infrastructure projects.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2012</div><div class="timeline-event">Achieved ISO 9001 certification. Crossed 1,000 clients milestone.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2016</div><div class="timeline-event">Pan-MP expansion. Started delivery network to 50+ cities and towns.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2020</div><div class="timeline-event">New 50,000 sq ft warehouse inaugurated. Digital ordering system launched.</div></div>
+          <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-year">2024</div><div class="timeline-event">Celebrating 20 years. 2,500+ clients, 500+ products, 50+ cities covered.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Core Values</div>
+      <h2 class="section-title reveal">WHAT DRIVES <span style="color:var(--orange)">US</span></h2>
+      <div class="values-grid">
+        <div class="flip-card reveal stagger-1"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">🎯</div><h3 class="flip-front-title">Quality First</h3></div><div class="flip-back"><p class="flip-back-text">We never compromise on product quality. Every pipe is tested to meet ISI and ISO standards before it leaves our warehouse.</p></div></div></div>
+        <div class="flip-card reveal stagger-2"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">🤝</div><h3 class="flip-front-title">Integrity</h3></div><div class="flip-back"><p class="flip-back-text">Honest pricing, transparent business practices, and genuine after-sales support. We believe in relationships built on trust.</p></div></div></div>
+        <div class="flip-card reveal stagger-3"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">⚡</div><h3 class="flip-front-title">Reliability</h3></div><div class="flip-back"><p class="flip-back-text">When we commit to a delivery date, we deliver. Our on-time delivery rate is over 98% backed by our large inventory.</p></div></div></div>
+        <div class="flip-card reveal stagger-4"><div class="flip-inner"><div class="flip-front"><div class="flip-front-icon">❤️</div><h3 class="flip-front-title">Customer First</h3></div><div class="flip-back"><p class="flip-back-text">Every decision we make starts with: "What's best for our customer?" From product selection to after-sales support.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section style="background:var(--bg-card)">
+    <div class="container">
+      <div class="section-label reveal">The People</div>
+      <h2 class="section-title reveal">MEET OUR <span style="color:var(--orange)">TEAM</span></h2>
+      <div class="team-grid">
+        <div class="team-card reveal stagger-1"><img class="team-img" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=70" alt="Owner" loading="lazy"><div class="team-info"><div class="team-name">Ramesh Agarwal</div><div class="team-role">Founder & Director</div></div></div>
+        <div class="team-card reveal stagger-2"><img class="team-img" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=70" alt="Sales Manager" loading="lazy"><div class="team-info"><div class="team-name">Priya Sharma</div><div class="team-role">Sales Manager</div></div></div>
+        <div class="team-card reveal stagger-3"><img class="team-img" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=70" alt="Logistics Head" loading="lazy"><div class="team-info"><div class="team-name">Suresh Malhotra</div><div class="team-role">Logistics Head</div></div></div>
+        <div class="team-card reveal stagger-4"><img class="team-img" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=70" alt="Technical Expert" loading="lazy"><div class="team-info"><div class="team-name">Vikram Joshi</div><div class="team-role">Technical Expert</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Find Us</div>
+      <h2 class="section-title reveal">VISIT OUR <span style="color:var(--orange)">STORE</span></h2>
+      <div class="maps-wrap reveal" style="margin-top:40px">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117943.45566584!2d75.7849305!3d22.7195687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1714000000000!5m2!1sen!2sin" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ==================== PROJECTS PAGE ==================== -->
+<div class="page" id="page-projects">
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:linear-gradient(135deg, rgba(5,8,13,0.92) 0%, rgba(15,21,32,0.7) 100%), url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1400&q=80')"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">Home / <span>Projects & Business</span></div>
+      <h1 class="page-hero-title">PROJECTS &<br><span>PRODUCTS</span></h1>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Our Work</div>
+      <h2 class="section-title reveal">PROJECT <span style="color:var(--orange)">GALLERY</span></h2>
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" onclick="filterGallery('all',this)">All Projects</button>
+        <button class="filter-btn" onclick="filterGallery('residential',this)">Residential</button>
+        <button class="filter-btn" onclick="filterGallery('commercial',this)">Commercial</button>
+        <button class="filter-btn" onclick="filterGallery('industrial',this)">Industrial</button>
+        <button class="filter-btn" onclick="filterGallery('infrastructure',this)">Infrastructure</button>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-card" data-cat="residential"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70" alt="Project" loading="lazy"><div class="gallery-overlay"><div class="gallery-title">Shree Residency Complex</div><div class="gallery-meta">📍 Vijay Nagar, Indore</div><span class="gallery-type">Residential</span></div></div>
+        <div class="gallery-card" data-cat="industrial"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=70" alt="Project" loading="lazy"><div class="gallery-overlay"><div class="gallery-title">Pithampur Factory Complex</div><div class="gallery-meta">📍 Pithampur Industrial Area</div><span class="gallery-type">Industrial</span></div></div>
+        <div class="gallery-card" data-cat="infrastructure"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=70" alt="Project" loading="lazy"><div class="gallery-overlay"><div class="gallery-title">Smart City Water Network</div><div class="gallery-meta">📍 Indore Smart City</div><span class="gallery-type">Infrastructure</span></div></div>
+        <div class="gallery-card" data-cat="commercial"><img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=70" alt="Project" loading="lazy"><div class="gallery-overlay"><div class="gallery-title">Treasure Island Mall</div><div class="gallery-meta">📍 M.G. Road, Indore</div><span class="gallery-type">Commercial</span></div></div>
+        <div class="gallery-card" data-cat="residential"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=70" alt="Project" loading="lazy"><div class="gallery-overlay"><div class="gallery-title">Green City Apartments</div><div class="gallery-meta">📍 Scheme 54, Indore</div><span class="gallery-type">Residential</span></div></div>
+        <div class="gallery-card" data-cat="infrastructure"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=70" alt="Project" loading="lazy"><div class="gallery-overlay"><div class="gallery-title">Gas Pipeline Project</div><div class="gallery-meta">📍 Bhopal–Indore Corridor</div><span class="gallery-type">Infrastructure</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT CATALOG -->
+  <section style="background:var(--bg-card)">
+    <div class="container">
+      <div class="section-label reveal">Full Catalog</div>
+      <h2 class="section-title reveal">OUR <span style="color:var(--orange)">PRODUCTS</span></h2>
+      <div class="catalog-grid">
+        <div class="catalog-card reveal stagger-1"><div class="catalog-stripe"></div><div class="catalog-body"><div class="catalog-icon">🔩</div><div class="catalog-name">GI Pipes</div><div class="catalog-specs"><span class="spec-tag">IS:1239</span><span class="spec-tag">½" – 6"</span><span class="spec-tag">Light/Medium/Heavy</span></div><button class="catalog-btn" onclick="showPage('contact')">Enquire Now</button></div></div>
+        <div class="catalog-card reveal stagger-2"><div class="catalog-stripe"></div><div class="catalog-body"><div class="catalog-icon">⚙️</div><div class="catalog-name">MS Pipes</div><div class="catalog-specs"><span class="spec-tag">IS:3589</span><span class="spec-tag">6" – 36"</span><span class="spec-tag">ERW/SAW</span></div><button class="catalog-btn" onclick="showPage('contact')">Enquire Now</button></div></div>
+        <div class="catalog-card reveal stagger-3"><div class="catalog-stripe"></div><div class="catalog-body"><div class="catalog-icon">🟡</div><div class="catalog-name">PVC Pipes</div><div class="catalog-specs"><span class="spec-tag">IS:4985</span><span class="spec-tag">½" – 12"</span><span class="spec-tag">SWR/UPVC</span></div><button class="catalog-btn" onclick="showPage('contact')">Enquire Now</button></div></div>
+        <div class="catalog-card reveal stagger-4"><div class="catalog-stripe"></div><div class="catalog-body"><div class="catalog-icon">🔵</div><div class="catalog-name">HDPE Pipes</div><div class="catalog-specs"><span class="spec-tag">IS:4984</span><span class="spec-tag">PE63/PE80/PE100</span><span class="spec-tag">20mm–630mm</span></div><button class="catalog-btn" onclick="showPage('contact')">Enquire Now</button></div></div>
+        <div class="catalog-card reveal stagger-5"><div class="catalog-stripe"></div><div class="catalog-body"><div class="catalog-icon">✨</div><div class="catalog-name">SS Pipes</div><div class="catalog-specs"><span class="spec-tag">Grade 304/316</span><span class="spec-tag">Seamless/Welded</span><span class="spec-tag">Food Grade</span></div><button class="catalog-btn" onclick="showPage('contact')">Enquire Now</button></div></div>
+        <div class="catalog-card reveal stagger-6"><div class="catalog-stripe"></div><div class="catalog-body"><div class="catalog-icon">🔗</div><div class="catalog-name">Pipe Fittings</div><div class="catalog-specs"><span class="spec-tag">Elbows</span><span class="spec-tag">Tees</span><span class="spec-tag">Flanges</span><span class="spec-tag">Reducers</span></div><button class="catalog-btn" onclick="showPage('contact')">Enquire Now</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS -->
+  <section>
+    <div class="container">
+      <div class="section-label reveal">Partnerships</div>
+      <h2 class="section-title reveal">BRAND <span style="color:var(--orange)">PARTNERS</span></h2>
+      <div class="brands-strip reveal">
+        <div class="brands-label">Authorized Dealers & Stockists</div>
+        <div class="brands-track" id="brands-track">
+          <span class="brand-logo">TATA Steel</span>
+          <span class="brand-logo">JSW Steel</span>
+          <span class="brand-logo">SAIL Pipes</span>
+          <span class="brand-logo">Supreme Industries</span>
+          <span class="brand-logo">Finolex Pipes</span>
+          <span class="brand-logo">Prince Pipes</span>
+          <span class="brand-logo">Ashirvad Pipes</span>
+          <span class="brand-logo">Surya Roshni</span>
+          <span class="brand-logo">TATA Steel</span>
+          <span class="brand-logo">JSW Steel</span>
+          <span class="brand-logo">SAIL Pipes</span>
+          <span class="brand-logo">Supreme Industries</span>
+          <span class="brand-logo">Finolex Pipes</span>
+          <span class="brand-logo">Prince Pipes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="video-section">
+    <div class="container">
+      <div class="section-label reveal">Inside Supreme Pipes</div>
+      <h2 class="section-title reveal">OUR <span style="color:var(--orange)">FACILITY</span></h2>
+      <div class="video-wrap reveal">
+        <img class="video-thumb" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1200&q=70" alt="Warehouse" loading="lazy">
+        <button class="play-btn" onclick="alert('Video would play here. Embed your YouTube link!')">▶</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ==================== CONTACT PAGE ==================== -->
+<div class="page" id="page-contact">
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:linear-gradient(135deg, rgba(5,8,13,0.92) 0%, rgba(15,21,32,0.7) 100%), url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1400&q=80')"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">Home / <span>Contact Us</span></div>
+      <h1 class="page-hero-title">GET IN <span>TOUCH</span></h1>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <div class="section-label reveal">Send Message</div>
+          <h2 class="section-title reveal" style="font-size:clamp(28px,4vw,48px)">REQUEST A <span style="color:var(--orange)">QUOTE</span></h2>
+          <div class="contact-form-wrap reveal">
+            <form id="contact-form" onsubmit="handleSubmit(event)">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" type="text" placeholder="Your full name" required></div>
+                <div class="form-group"><label class="form-label">Phone Number</label><input class="form-input" type="tel" placeholder="+91 98765 43210" required></div>
+              </div>
+              <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="you@example.com"></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                <div class="form-group"><label class="form-label">City</label><input class="form-input" type="text" placeholder="Your city"></div>
+                <div class="form-group"><label class="form-label">Product Interest</label><select class="form-select form-input"><option>GI Pipes</option><option>MS Pipes</option><option>PVC Pipes</option><option>HDPE Pipes</option><option>SS Pipes</option><option>Pipe Fittings</option><option>Multiple Products</option></select></div>
+              </div>
+              <div class="form-group"><label class="form-label">Message / Requirements</label><textarea class="form-textarea" placeholder="Describe your project requirements, quantities, sizes needed..."></textarea></div>
+              <button type="submit" class="btn-primary" style="width:100%;justify-content:center;display:block;text-align:center">Send Enquiry →</button>
+            </form>
+          </div>
+        </div>
+        <div class="contact-info reveal-right">
+          <div class="section-label">Reach Us</div>
+          <h2 class="section-title" style="font-size:clamp(28px,4vw,48px)">CONTACT <span style="color:var(--orange)">INFO</span></h2>
+          <div class="contact-info-card">
+            <div class="contact-info-row"><div class="contact-info-icon">📍</div><div><div class="contact-info-text">Address</div><div class="contact-info-val">123, Pipe Market, Rajwada Area, Indore, Madhya Pradesh — 452001</div></div></div>
+            <div class="contact-info-row"><div class="contact-info-icon">📞</div><div><div class="contact-info-text">Phone</div><div class="contact-info-val">+91 98765 43210</div></div></div>
+            <div class="contact-info-row"><div class="contact-info-icon">✉️</div><div><div class="contact-info-text">Email</div><div class="contact-info-val">info@supremepipes.in</div></div></div>
+            <div class="contact-info-row"><div class="contact-info-icon">🕐</div><div><div class="contact-info-text">Business Hours</div><div class="contact-info-val">Mon–Sat: 9:00 AM – 7:00 PM</div></div></div>
+          </div>
+          <a href="https://wa.me/919876543210?text=Hello!%20I%20am%20interested%20in%20your%20pipe%20products." target="_blank" class="btn-primary" style="display:flex;align-items:center;gap:10px;justify-content:center;background:linear-gradient(135deg,#25D366,#128C7E)">
+            <span style="font-size:20px">💬</span> Chat on WhatsApp
+          </a>
+          <div class="maps-wrap" style="height:250px">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117943.45566584!2d75.7849305!3d22.7195687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1714000000000!5m2!1sen!2sin" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand reveal">
+        <div class="nav-logo" style="margin-bottom:16px">
+          <div class="logo-icon">🔩</div>
+          <div class="logo-text">SUPREME <span>PIPES</span></div>
+        </div>
+        <p class="footer-tagline">India's trusted pipe supplier since 2004. Delivering quality GI, MS, PVC, HDPE, and SS pipes across Madhya Pradesh.</p>
+        <div class="footer-socials">
+          <a class="social-btn" href="#" title="LinkedIn">in</a>
+          <a class="social-btn" href="#" title="Instagram">📷</a>
+          <a class="social-btn" href="https://wa.me/919876543210" title="WhatsApp">💬</a>
+          <a class="social-btn" href="#" title="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="reveal stagger-2">
+        <h4 class="footer-heading">Quick Links</h4>
+        <div class="footer-links">
+          <a class="footer-link" href="#" onclick="showPage('home')">Home</a>
+          <a class="footer-link" href="#" onclick="showPage('about')">About Us</a>
+          <a class="footer-link" href="#" onclick="showPage('projects')">Products</a>
+          <a class="footer-link" href="#" onclick="showPage('projects')">Projects</a>
+          <a class="footer-link" href="#" onclick="showPage('contact')">Contact Us</a>
+          <a class="footer-link" href="#" onclick="showPage('contact')">Get a Quote</a>
+        </div>
+      </div>
+      <div class="reveal stagger-3">
+        <h4 class="footer-heading">Our Products</h4>
+        <div class="footer-tags">
+          <span class="footer-tag">GI Pipes</span>
+          <span class="footer-tag">MS Pipes</span>
+          <span class="footer-tag">PVC Pipes</span>
+          <span class="footer-tag">HDPE Pipes</span>
+          <span class="footer-tag">SS Pipes</span>
+          <span class="footer-tag">Pipe Fittings</span>
+          <span class="footer-tag">ERW Pipes</span>
+          <span class="footer-tag">Seamless Pipes</span>
+        </div>
+      </div>
+      <div class="reveal stagger-4">
+        <h4 class="footer-heading">Contact Info</h4>
+        <div class="footer-contact">
+          <div class="footer-contact-row"><span class="footer-contact-icon">📍</span><span>123, Pipe Market, Rajwada Area, Indore, MP — 452001</span></div>
+          <div class="footer-contact-row"><span class="footer-contact-icon">📞</span><span>+91 98765 43210</span></div>
+          <div class="footer-contact-row"><span class="footer-contact-icon">✉️</span><span>info@supremepipes.in</span></div>
+          <div class="footer-contact-row"><span class="footer-contact-icon">🕐</span><span>Mon–Sat: 9AM – 7PM</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 Supreme Pipes, Indore. All rights reserved.</p>
+      <p class="footer-made">Made with <span>❤️</span> in <strong>Indore</strong></p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp-float" href="https://wa.me/919876543210?text=Hello!%20I%20am%20interested%20in%20your%20pipe%20products." target="_blank">
+  <span>💬</span>
+  <span class="wa-tooltip">Chat with us!</span>
+</a>
+
+<!-- BACK TO TOP -->
+<div id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+<script>
+// ---- PAGE NAVIGATION ----
+function showPage(id, linkEl) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + id).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+  if (linkEl) linkEl.classList.add('active');
+  else {
+    const map = { home: 0, about: 1, projects: 2, contact: 3 };
+    const idx = map[id];
+    const links = document.querySelectorAll('nav .nav-link');
+    if (links[idx]) links[idx].classList.add('active');
+  }
+  setTimeout(initReveal, 100);
+}
+
+// ---- MOBILE MENU ----
+function toggleMenu() {
+  const h = document.getElementById('hamburger');
+  const m = document.getElementById('mobile-menu');
+  h.classList.toggle('open');
+  m.classList.toggle('open');
+}
+
+// ---- NAVBAR SCROLL ----
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+  const prog = document.getElementById('scroll-progress');
+  const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  prog.style.width = pct + '%';
+  const bt = document.getElementById('back-top');
+  bt.classList.toggle('show', window.scrollY > 300);
+});
+
+// ---- CURSOR ----
+const dot = document.getElementById('cursor-dot');
+const ring = document.getElementById('cursor-ring');
+let mx = 0, my = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+function animCursor() {
+  rx += (mx - rx) * 0.15;
+  ry += (my - ry) * 0.15;
+  dot.style.transform = `translate(${mx - 4}px, ${my - 4}px)`;
+  ring.style.transform = `translate(${rx - 18}px, ${ry - 18}px)`;
+  requestAnimationFrame(animCursor);
+}
+animCursor();
+document.querySelectorAll('a, button, .why-card, .product-card, .gallery-card, .team-card, .flip-card').forEach(el => {
+  el.addEventListener('mouseenter', () => document.body.classList.add('hovering'));
+  el.addEventListener('mouseleave', () => document.body.classList.remove('hovering'));
+});
+
+// ---- REVEAL ON SCROLL ----
+function initReveal() {
+  const activePage = document.querySelector('.page.active');
+  if (!activePage) return;
+  const els = activePage.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  els.forEach(el => obs.observe(el));
+}
+initReveal();
+
+// ---- COUNTERS ----
+function initCounters() {
+  document.querySelectorAll('.counter').forEach(el => {
+    const target = +el.dataset.target;
+    let start = 0;
+    const dur = 2000;
+    const step = dur / 60;
+    const inc = target / 60;
+    const timer = setInterval(() => {
+      start += inc;
+      if (start >= target) { el.textContent = target.toLocaleString(); clearInterval(timer); }
+      else el.textContent = Math.floor(start).toLocaleString();
+    }, step);
+  });
+}
+const statsObs = new IntersectionObserver(entries => {
+  if (entries[0].isIntersecting) { initCounters(); statsObs.disconnect(); }
+}, { threshold: 0.3 });
+const statsEl = document.querySelector('.stats-grid');
+if (statsEl) statsObs.observe(statsEl);
+
+// ---- GALLERY FILTER ----
+function filterGallery(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gallery-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.opacity = '1';
+      card.style.transform = 'scale(1)';
+      card.style.display = 'block';
+    } else {
+      card.style.opacity = '0';
+      card.style.transform = 'scale(0.9)';
+      setTimeout(() => {
+        if (card.dataset.cat !== cat && cat !== 'all') card.style.display = 'none';
+      }, 400);
+    }
+  });
+}
+
+// ---- CONTACT FORM ----
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.textContent = '✅ Enquiry Sent! We will call you soon.';
+    btn.style.background = 'linear-gradient(135deg,#25D366,#128C7E)';
+    e.target.reset();
+    setTimeout(() => {
+      btn.textContent = 'Send Enquiry →';
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 4000);
+  }, 1500);
+}
+
+// ---- 3D TILT ON CARDS ----
+document.querySelectorAll('.why-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left - r.width / 2) / (r.width / 2);
+    const y = (e.clientY - r.top - r.height / 2) / (r.height / 2);
+    card.style.transform = `perspective(1000px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-8px)`;
+  });
+  card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+});
+
+// ---- PREVENT DEFAULT ON HASH LINKS ----
+document.querySelectorAll('a[href="#"]').forEach(a => a.addEventListener('click', e => e.preventDefault()));
+</script>
+
+</body>
+</html>
